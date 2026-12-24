@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ave × $QRL 交易大赛｜20,000 U 奖池</title>
+  <meta name="description" content="在 Ave 交易 $QRL，瓜分价值 20,000 U 的奖池：交易量排行榜、达标平分池、Ave 社群激励同时进行，2% 交易税全部补回。">
+  <meta name="theme-color" content="#08060d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ave × $QRL 交易大赛">
+  <meta property="og:description" content="在 Ave 交易 $QRL，瓜分价值 20,000 U 的奖池：交易量排行榜、达标平分池、Ave 社群激励同时进行，2% 交易税全部补回。">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im1hcmsiIHgxPSI1IiB5MT0iNSIgeDI9IjU4IiB5Mj0iNTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI2Q5YzRmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5MTY0ZmMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJ1cmwoI21hcmspIi8+CiAgPHBhdGggZD0iTTE4IDI4YzAtOS4zIDYuNi0xNSAxNi0xNWgxNWMwIDkuNS02LjMgMTUtMTUuOCAxNUgxOFoiIGZpbGw9IiMwOTA2MGUiLz4KICA8cGF0aCBkPSJNMTggNTFWMzkuNUMxOCAzMSAyNCAyNyAzMiAyN2g2YzAgOC41LTQuNiAxNC0xMyAxNHYyLjZDMjUgNDguMyAyMi41IDUxIDE4IDUxWiIgZmlsbD0iIzA5MDYwZSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iNDUiIHI9IjciIGZpbGw9IiMwOTA2MGUiLz4KPC9zdmc+Cg==">
+  <link rel="alternate" hreflang="en" href="https://qrl.aveai.trade/">
+  <link rel="alternate" hreflang="zh-CN" href="https://qrl.aveai.trade/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://qrl.aveai.trade/">
+  <script>(function(){try{var k='qrl-lang',q=new URLSearchParams(location.search).get('lang'),p;if(q){p=/^zh/i.test(q)?'zh':'en';localStorage.setItem(k,p);}else{p=localStorage.getItem(k);}if(!p)return;if(p!=='zh')location.replace('../'+location.hash);}catch(e){}})();</script>
+  <style>
+:root{
+  --bg:#08060d;--bg2:#0e0b16;--card:#13101d;--card2:#191526;--line:#272138;--line2:#383050;
+  --text:#e9eef0;--muted:#94a3a8;--dim:#66767c;
+  --em:#b699ff;--em-deep:#9164fc;--em-soft:rgba(160,120,255,.12);--em-line:rgba(160,120,255,.35);
+  --gold:#f3c35b;--silver:#cfd8dc;--bronze:#e0a274;--red:#ff6b6b;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--em);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+code{font-family:var(--mono)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip-link{position:absolute;left:-999px}.skip-link:focus{left:12px;top:12px;z-index:99;background:var(--em);color:#000;padding:8px 12px;border-radius:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 下载条 */
+.dl-bar{background:#15101f;border-bottom:1px solid var(--line)}
+.dl-bar .wrap{display:flex;align-items:center;gap:12px;padding-top:9px;padding-bottom:9px}
+.dl-logo{width:26px;height:23px}
+.dl-text{flex:1;font-size:14px;line-height:1.35;display:flex;flex-direction:column}.dl-text span{color:var(--muted)}
+.dl-btn{background:var(--em);color:#0d0718;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.dl-close{background:none;border:0;color:var(--muted);font-size:22px;cursor:pointer;padding:0 4px}
+
+/* 顶栏 */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(8,6,13,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:10px;height:62px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--text);font-weight:750;font-size:18px}
+.brand:hover{text-decoration:none}
+.brand img{display:block}
+.brand-ave img{width:28px;height:25px}
+.brand-qrl img{width:28px;height:28px;border-radius:7px}
+.cross{color:var(--dim);font-size:16px}
+.topnav{margin-left:auto;display:flex;gap:4px}
+.topnav a{color:var(--muted);font-size:15px;padding:6px 10px;border-radius:8px}
+.topnav a:hover{color:var(--text);background:var(--card);text-decoration:none}
+.lang-switch{margin-left:6px;border:1px solid var(--line2);color:var(--text);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.lang-switch:hover{border-color:var(--em);text-decoration:none}
+
+/* 首屏 */
+.hero-band{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 420px at 85% 0%,rgba(160,120,255,.16),transparent 60%),var(--bg)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero-partners{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:17px;font-weight:650}
+.hero-partners img{display:block}
+.hero-partners .x{color:var(--dim);font-weight:400}
+.hero h1{margin-top:18px;font-size:60px;line-height:1.08;font-weight:800;letter-spacing:-1.5px}
+.hero h1 em{font-style:normal;color:var(--em)}
+.hero-pool{margin-top:22px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.hero-pool b{font-size:64px;line-height:1;font-weight:800;letter-spacing:-1px}
+.hero-pool span{font-size:20px;color:var(--muted);font-weight:600}
+.hero-time{margin-top:18px;font-size:17px;color:var(--muted)}
+.hero-min{margin-top:16px;display:inline-block;padding:10px 16px;border:1px solid rgba(243,186,47,.4);border-radius:12px;background:rgba(243,186,47,.1);font-size:17px;line-height:1.5;color:var(--text)}
+.hero-min b{color:#f3ba2f;font-weight:750}
+.hero-time em{font-style:normal;color:var(--text);font-weight:650;margin-right:10px}
+.actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:50px;padding:0 24px;border-radius:12px;font-size:17px;font-weight:700;border:1px solid transparent;cursor:pointer}
+.btn:hover{text-decoration:none}
+.btn-cta{background:var(--em);color:#0d0718}
+.btn-cta:hover{background:#d0bdff}
+.btn-ghost{border-color:var(--line2);color:var(--text);background:transparent}
+.btn-ghost:hover{border-color:var(--em)}
+.hero-visual{position:relative;aspect-ratio:1;border-radius:28px;background:linear-gradient(160deg,#1c1330,#0b0813);border:1px solid var(--line2);display:grid;place-items:center;overflow:hidden}
+.hero-visual .mark{width:62%;height:62%;border-radius:22%;box-shadow:0 30px 80px -20px rgba(160,120,255,.55)}
+.hero-visual .ave-chip{position:absolute;left:22px;top:22px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid var(--line2);border-radius:999px;padding:6px 14px 6px 10px;font-weight:700;font-size:15px}
+.hero-visual .ave-chip img{width:22px;height:20px}
+.hero-visual .chain-chip{position:absolute;right:22px;bottom:22px;background:rgba(243,186,47,.12);color:#f3ba2f;border:1px solid rgba(243,186,47,.35);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
+
+/* 分享到社群（12/23，照 OFT 第二季） */
+.share-row{margin-top:14px}
+.share-link{display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:8px 0;color:var(--em);font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.share-link:hover{color:#d0bdff}
+.share-link:focus-visible,.share-mini:focus-visible{outline:2px solid var(--em);outline-offset:2px;border-radius:8px}
+.share-row[hidden],.share-mini,.share-mini[hidden]{display:none}
+
+/* 通用面板 */
+.content{display:grid;gap:28px;padding-top:36px;padding-bottom:80px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.panel-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.panel-head h2{font-size:24px;line-height:1.3}
+.panel-head p{margin-top:4px;color:var(--muted);font-size:16px}
+.panel-body{padding:24px 28px 28px}
+.head-link{font-size:15px;white-space:nowrap}
+
+/* 我的数据 */
+#me{scroll-margin-top:76px}#me[hidden],#me [hidden]{display:none}
+.me{position:relative;border-color:var(--em-line);background:radial-gradient(700px 320px at 0% 0%,rgba(160,120,255,.2),transparent 65%),var(--card)}
+.me-top{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;padding:24px 28px 0}
+.me-top h2{font-size:24px;line-height:1.3}
+.me-chip{border:1px solid var(--line2);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:700;color:var(--muted)}
+.me-chip.on{background:var(--em);border-color:var(--em);color:#0d0718}
+.me-wallet{margin-left:auto;display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:14px;color:var(--muted)}
+.me-wallet button{background:none;border:0;padding:6px 0;color:var(--em);font:inherit;font-family:inherit;font-weight:700;cursor:pointer}
+.me-form{display:flex;flex-wrap:wrap;gap:10px;padding:16px 28px 26px}
+.me-form p{flex:1 1 100%;color:var(--muted);font-size:16px}
+.me-form p.err{color:var(--red)}
+.me-form input{flex:1 1 260px;min-width:0;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2);color:var(--text);font:16px var(--mono)}
+.me-form input:focus{outline:2px solid var(--em);outline-offset:1px}
+.me-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;padding:18px 28px 28px}
+.me-label{color:var(--muted);font-size:16px}
+.me-reward{display:block;margin-top:2px;font-size:68px;line-height:1.1;font-weight:800;letter-spacing:-1.5px;color:var(--em);overflow-wrap:anywhere}
+.me-reward.zero{color:var(--text)}
+.me-stats{margin:18px 0 0;border-top:1px solid var(--line2)}
+.me-stats div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.me-stats dt{color:var(--muted);font-size:16px}.me-stats dd{margin:0;font-size:22px;font-weight:750;text-align:right}
+.me-stats .tax dd{color:var(--gold)}
+.me-next{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--em-soft);border:1px solid var(--em-line);font-size:16px;line-height:1.5}
+.me-small{margin-top:10px;color:var(--dim);font-size:14px}
+.me-items{list-style:none;margin:0;padding:0;display:grid;gap:10px;align-content:start}
+.me-items li{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:13px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center}
+.me-items h3{font-size:16px}.me-items b{grid-row:span 2;font-size:21px;font-weight:800;color:var(--dim);white-space:nowrap}
+.me-items .win b{color:var(--em)}.me-items .wait b{font-size:15px;color:var(--gold)}.me-items .done b{font-size:15px;color:var(--em)}
+.me-items p{color:var(--muted);font-size:14px;line-height:1.45}
+.me-bar{grid-column:1/-1;height:6px;border-radius:6px;background:var(--line2);margin-top:8px;overflow:hidden}.me-bar i{display:block;height:100%;background:var(--em);border-radius:6px}
+.mobile-action .has-reward{border-color:var(--em-line);color:var(--em)}
+.board-table tr.mine>*{background:var(--em-soft)}.mine-tag{margin-left:8px;background:var(--em);color:#0d0718;border-radius:6px;padding:1px 7px;font:700 12px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+
+/* 参赛代币 */
+.scope-note{display:flex;gap:10px;align-items:flex-start;background:var(--em-soft);border:1px solid var(--em-line);border-radius:12px;padding:14px 16px;font-size:16px}
+.scope-note b{color:var(--em)}
+.tokens{margin-top:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.token{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.token-top{display:flex;align-items:center;gap:10px}
+.token-rank{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-weight:800;font-size:15px;background:var(--line);color:var(--text)}
+.token:nth-child(1) .token-rank{background:var(--gold);color:#241a00}
+.token:nth-child(2) .token-rank{background:var(--silver);color:#1b2224}
+.token:nth-child(3) .token-rank{background:var(--bronze);color:#2a1606}
+.token-logo{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none}
+.token-name{font-weight:750;font-size:18px}
+.token-sub{color:var(--muted);font-size:14px}
+.token-addr{font-size:13px;color:var(--dim)}
+.token .btn{min-height:42px;font-size:15px;margin-top:auto}
+.token-pending{grid-column:1/-1;text-align:center;color:var(--muted);padding:26px;border:1px dashed var(--line2);border-radius:14px}
+.all-tokens{margin-top:14px;font-size:15px;color:var(--muted)}
+
+.coin{margin-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:20px}
+.coin img{display:block;width:64px;height:64px;border-radius:50%}.coin h3{font-size:22px;line-height:1.3}.coin p{color:var(--muted);font-size:15px}
+.coin code{display:block;margin-top:6px;font-size:14px;color:var(--muted);overflow-wrap:anywhere}.coin-btns{display:flex;gap:10px;flex-wrap:wrap}
+.tax-eg{margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.tax-eg span{color:var(--muted);font-size:14px}.tax-eg b{display:block;font-size:24px;line-height:1.3}.tax-eg div:last-child b{color:var(--em)}
+.plain{margin:14px 0 0;padding-left:20px;color:var(--muted);font-size:15px}.plain li{margin:4px 0}
+
+/* 奖励 */
+.overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ov{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.ov small{display:block;color:var(--em);font-weight:700;font-size:13px;letter-spacing:.5px}
+.ov h3{margin-top:6px;font-size:17px}
+.ov b{display:block;margin-top:8px;font-size:28px;line-height:1.1}
+.ov b span{font-size:15px;color:var(--muted);font-weight:600;margin-left:4px}
+.ov p{margin-top:6px;color:var(--muted);font-size:14px;line-height:1.5}
+.act{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.act-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.act-tag{display:inline-block;background:var(--em-soft);color:var(--em);border:1px solid var(--em-line);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+.act-head h3{font-size:20px}
+.act-head .amt{margin-left:auto;font-size:22px;font-weight:800}
+.act-head .amt span{font-size:14px;color:var(--muted);margin-left:3px}
+.act-desc{margin-top:8px;color:var(--muted);font-size:16px}
+.act-desc strong{color:var(--text)}
+.table-scroll{overflow-x:auto;margin-top:14px}
+table{border-collapse:collapse;width:100%}
+.prize-table th,.prize-table td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--line);font-size:16px;white-space:nowrap}
+.prize-table th:first-child,.prize-table td:first-child{text-align:left}
+.prize-table thead th{color:var(--muted);font-weight:600;font-size:14px;background:var(--bg2)}
+.prize-table tbody tr:nth-child(1) th{color:var(--gold)}
+.prize-table tbody tr:nth-child(2) th{color:var(--silver)}
+.prize-table tbody tr:nth-child(3) th{color:var(--bronze)}
+.prize-table tfoot th,.prize-table tfoot td{font-weight:750;border-bottom:0}
+.unit{color:var(--muted);font-size:13px;margin-left:3px}
+.join{margin-top:16px;display:flex;gap:18px;align-items:center;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.join p{color:var(--muted);font-size:15px}
+.join-qr{position:relative;flex:none;width:148px;height:148px;border-radius:12px;overflow:hidden;background:#fff}.join-qr img{display:block}
+.join-qr .join-logo{position:absolute;left:50%;top:50%;width:30px;height:30px;transform:translate(-50%,-50%);border-radius:7px;box-shadow:0 0 0 3px #fff}
+.join-main{display:flex;flex-direction:column;gap:12px;min-width:0}.join-btns{display:flex;gap:10px;flex-wrap:wrap}
+.signup{margin-top:16px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.signup-steps{margin:0;padding-left:20px;font-size:15px;color:var(--text)}.signup-steps li{margin:3px 0}
+.join-tip{color:var(--muted);font-size:15px}
+.signup-box{min-width:260px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.signup-box .wallet{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 8px;min-height:40px;padding:6px 12px;border:1px solid var(--line2);border-radius:10px;background:transparent;font-family:var(--mono);font-size:14px;color:var(--text);cursor:pointer;text-align:left}
+.signup-box .wallet i{font-style:normal;color:var(--em);font-weight:700}
+.signup-box .ok{color:var(--em);font-weight:700}.signup-box .err{color:var(--red);font-size:15px}
+.live{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.live b{display:block;font-size:28px;line-height:1.15;color:var(--em)}
+.live span{color:var(--muted);font-size:14px}
+.live p{grid-column:1/-1;color:var(--dim);font-size:13px}
+.join-pending{margin-top:14px;color:var(--muted);font-size:15px;border:1px dashed var(--line2);border-radius:12px;padding:14px 16px}
+.note{margin-top:20px;color:var(--dim);font-size:14px}
+
+/* 榜单 */
+.board-meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:14px 28px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.status{display:inline-flex;align-items:center;gap:6px;color:var(--text);font-weight:650}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dim)}
+.status[data-state=ready]::before{background:var(--em);box-shadow:0 0 0 4px var(--em-soft)}
+.status[data-state=error]::before{background:var(--red)}
+.countdown{margin-left:auto;color:var(--text);font-weight:650}
+.countdown b{color:var(--em)}
+.tabs{display:flex;gap:6px;padding:14px 28px 0}
+.tab{background:none;border:1px solid var(--line2);color:var(--muted);font:inherit;font-size:15px;font-weight:650;padding:7px 14px;border-radius:999px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--em);border-color:var(--em);color:#0d0718}
+.board-scroll{max-height:620px;overflow:auto;margin:14px 0 0}
+.board-table th,.board-table td{padding:12px 18px;border-bottom:1px solid var(--line);font-size:16px;text-align:left;white-space:nowrap}
+.board-table thead th{position:sticky;top:0;background:var(--bg2);color:var(--muted);font-weight:600;font-size:14px;z-index:1}
+.board-table .num{text-align:right}
+.board-table .rank{width:72px;font-weight:750;color:var(--muted)}
+.board-table tr.r1 .rank{color:var(--gold)}.board-table tr.r2 .rank{color:var(--silver)}.board-table tr.r3 .rank{color:var(--bronze)}
+.board-table .addr{font-family:var(--mono);font-size:15px}
+.board-table .reward{color:var(--em);font-weight:700}
+.board-table .pending{color:var(--dim)}
+.empty{margin:14px 28px 0;padding:18px;text-align:center;color:var(--muted);border:1px dashed var(--line2);border-radius:12px}
+.empty h3{color:var(--text);font-size:18px;margin-bottom:6px}
+.ban{margin:0;padding:14px 28px;font-size:15px;line-height:1.55;background:rgba(255,92,92,.08);border-bottom:1px solid var(--line);color:var(--text)}.ban[hidden]{display:none}.ban b{color:var(--red);margin-right:6px}
+.voided{padding:18px 28px;border-top:1px solid var(--line)}.voided[hidden]{display:none}.voided h3{font-size:16px;color:var(--red)}
+.voided ul{list-style:none;margin:8px 0 0;padding:0}.voided li{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}.voided li span:first-child{font-family:var(--mono);color:var(--text)}
+.voided p{margin-top:12px;font-size:15px;line-height:1.55;color:var(--muted)}.voided a{color:var(--em);font-weight:700;white-space:nowrap}
+.board-foot{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;padding:14px 28px 22px;color:var(--muted);font-size:15px}
+.board-foot b{color:var(--text)}
+
+/* 参与方式 */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps li{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:20px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--em);color:#0d0718;font-weight:800;margin-bottom:12px}
+.steps h3{font-size:18px}
+.steps p{margin-top:6px;color:var(--muted);font-size:15px}
+
+/* 规则 */
+.rules section{display:grid;grid-template-columns:180px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.rules section:first-child{padding-top:0}.rules section:last-child{border-bottom:0;padding-bottom:0}
+.rules h3{font-size:17px;color:var(--em)}
+.rules ol,.rules ul{margin:0;padding-left:20px}
+.rules li{margin:4px 0;color:var(--text);font-size:16px}
+.rules li span{color:var(--muted)}
+.notice{color:var(--muted);font-size:14px;padding:0 4px}
+.notice h2{font-size:15px;color:var(--text);margin-bottom:6px}
+.notice dl{margin:0;display:grid;gap:4px}.notice dl div{display:flex;gap:10px}.notice dt{color:var(--text);min-width:5em}.notice dd{margin:0}
+
+footer{border-top:1px solid var(--line);padding:26px 0 110px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+footer .links{margin-left:auto;display:flex;gap:16px}
+
+.mobile-action{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;background:#241d36;color:var(--text);border:1px solid var(--line2);padding:10px 16px;border-radius:10px;font-size:15px;transition:.25s;z-index:50;max-width:90vw}
+.toast.visible{opacity:1;transform:translateX(-50%)}
+
+@media(max-width:960px){
+  .hero{grid-template-columns:1fr;gap:28px;padding-top:40px;padding-bottom:40px}
+  .hero-visual{display:none}
+  .overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topnav{display:none}
+  .lang-switch{margin-left:auto}
+}
+@media(max-width:760px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .hero h1{font-size:40px;letter-spacing:-.8px}
+  .hero-pool b{font-size:48px}
+  .hero-pool span{font-size:17px}
+  .actions .btn{flex:1 1 auto;white-space:nowrap;padding:0 12px}
+  .actions .hero-detail{display:none}
+  .hero{padding-top:28px;padding-bottom:36px}.hero-time em{display:block}
+  .me-top{padding:18px 18px 0}.me-top h2{font-size:21px}.me-form{padding:14px 18px 20px}.me-form .btn{flex:1 1 100%}
+  .me-grid{grid-template-columns:minmax(0,1fr);gap:20px;padding:12px 18px 20px}.me-reward{font-size:52px}
+  .content{padding-top:20px;padding-bottom:40px}
+  .me-wallet{font-size:13px;margin-left:0;width:100%;justify-content:space-between}.mine-tag{display:none}
+  .panel-head{padding:20px 18px 14px;flex-direction:column;align-items:flex-start}
+  .panel-head h2{font-size:21px}
+  .panel-body{padding:18px}
+  .tokens{grid-template-columns:1fr}
+  .coin{grid-template-columns:auto minmax(0,1fr);gap:14px;padding:16px}.coin-btns{grid-column:1/-1}.coin-btns .btn{flex:1 1 auto;padding:0 12px;white-space:nowrap}
+  .tax-eg{grid-template-columns:1fr;gap:8px}.tax-eg div{display:flex;justify-content:space-between;align-items:baseline}.tax-eg b{order:2;font-size:20px}
+  .overview{grid-template-columns:1fr 1fr;gap:10px}
+  .ov{padding:14px}
+  .ov b{font-size:23px}
+  .act-head .amt{margin-left:0;width:100%}
+  .board-meta,.board-foot,.ban,.voided{padding-left:18px;padding-right:18px}
+  .empty{margin:14px 18px 0}
+  .tabs{padding:14px 18px 0;overflow-x:auto}
+  .countdown{margin-left:0;width:100%}
+  .board-table th,.board-table td{padding:11px 6px;font-size:14px}
+  .board-table th:first-child{padding-left:14px}
+  .board-table td:last-child,.board-table th:last-child{padding-right:14px}
+  .board-table .rank{width:auto}
+  .board-table .addr{font-size:13px}
+  .board-table thead th{font-size:12px;white-space:normal}
+  .board-table .no-trade{white-space:normal;font-size:12px}
+  .prize-table th,.prize-table td{padding:10px 6px;font-size:15px}
+  .prize-table thead th{font-size:13px}
+  .board-table .addr .full{display:none}
+  .steps{grid-template-columns:1fr}
+  .join{flex-direction:column}.join-main{width:100%}.join-main p{text-align:center}.join-btns .btn{flex:1 1 100%}
+  .rules section{grid-template-columns:1fr;gap:6px}
+  .mobile-action{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(8,6,13,.94);border-top:1px solid var(--line)}
+  .can-share .share-mini{flex:0 0 50px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:46px;padding:0;background:none;border:1px solid var(--line2);border-radius:12px;color:var(--text);font:inherit;font-size:12px;line-height:1.2;cursor:pointer}
+  .can-share .mobile-action{gap:8px}.can-share .mobile-action .btn{font-size:15px;padding:0 8px}
+  .mobile-action .btn{flex:1 1 auto;min-height:46px;font-size:16px;padding:0 12px;white-space:nowrap}
+}
+@media(min-width:761px){.board-table .addr .short{display:none}}
+@media(max-width:360px){.prize-table th,.prize-table td{padding:10px 4px;font-size:13.5px}.board-table th,.board-table td,.board-table .addr{font-size:12px;padding-left:3px;padding-right:3px}.board-table thead th{font-size:11px;white-space:normal}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转至活动内容</a>
+  <div class="dl-bar" id="dl-bar" hidden><div class="wrap">
+    <img class="dl-logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNyAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIyLjM2OTcgMTkuNjc3M0wyMS4yMzk3IDE3Ljc3MzdINS4wMDAzOUwxMy4xMzI3IDMuNzAzMzlMMTEuMDA5MiAwSDguMjY4OThDNy42ODA1NiAwLjAwMTMyMDYgNy4xMDMwMyAwLjE1ODgwOCA2LjU5NTM5IDAuNDU2Mzc0QzYuMDg3NzUgMC43NTM5NCA1LjY2ODIgMS4xODA5MiA1LjM3OTU4IDEuNjkzN0wwLjQ2NTMxOSAxMC4zNjQ0QzAuMTc5NTgyIDEwLjg2NDkgMC4wMjkyOTY5IDExLjQzMTMgMC4wMjkyOTY5IDEyLjAwNzZDMC4wMjkyOTY5IDEyLjU4MzkgMC4xNzk1ODIgMTMuMTUwMiAwLjQ2NTMxOSAxMy42NTA3TDMuOTA1ODEgMTkuNzE3N0w1LjM3OTU4IDIyLjMxNjRDNS42MzIxOSAyMi43NjIxIDUuOTg0NTYgMjMuMTQzNCA2LjQwOTA5IDIzLjQzMDJDNi44MzM2MiAyMy43MTcgNy4zMTg3OSAyMy45MDE2IDcuODI2NiAyMy45Njk3QzcuOTcyMzMgMjMuOTkgOC4xMTkzMSAyNC4wMDAxIDguMjY2NDYgMjRIMTcuOTg2M0MxOC41NzQ1IDI0LjAwMDMgMTkuMTUyMyAyMy44NDQ3IDE5LjY2MDggMjMuNTQ4OUMyMC4xNjkyIDIzLjI1MzIgMjAuNTkwMiAyMi44Mjc5IDIwLjg4MDcgMjIuMzE2NEwyMi4zNDQ0IDE5LjcxNzdMMjIuMzY5NyAxOS42NzczWiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBkPSJNMjEuMjM5NyAxNy43NzQ0SDUuMDMwNzZMNS4wOTkwMiAxNy43MzRMMTAuNTM5MSAxNC40NjI5QzExLjM3ODQgMTMuOTE2OSAxMi4wMTAzIDEzLjU5ODMgMTIuNjA0NCAxMy40OTQ3QzEyLjYxNzggMTMuNDkzNSAxMi42MzE0IDEzLjQ5MzUgMTIuNjQ0OCAxMy40OTQ3TDEyLjc2MTEgMTMuNDc5NUwxMi45NjM0IDEzLjQ2NDRIMTMuMDg0N0MxMy4xODE5IDEzLjQ2NyAxMy4yNzg5IDEzLjQ3NDYgMTMuMzc1NCAxMy40ODcxQzEzLjk5NDcgMTMuNTcwNSAxNC42NTk2IDEzLjg3ODkgMTUuNTY0NiAxNC40MDIyTDIxLjIwOTQgMTcuNzU0MkwyMS4yMzk3IDE3Ljc3NDRaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0yMi4zNjk2IDE5LjY3OUwyMi4zNDE4IDE5LjcyN0wyMC44NzU2IDIyLjMxNTZDMjAuNTg2MyAyMi44MjcgMjAuMTY2MyAyMy4yNTI0IDE5LjY1ODcgMjMuNTQ4MkMxOS4xNTEgMjMuODQ0IDE4LjU3MzggMjMuOTk5NiAxNy45ODYyIDIzLjk5OTJIOC4yNjY0MUM4LjExOTI3IDIzLjk5OTMgNy45NzIyOSAyMy45ODkyIDcuODI2NTUgMjMuOTY4OEM3LjMxNzkxIDIzLjkwMTQgNi44MzE4MSAyMy43MTcgNi40MDYzOCAyMy40MzAxQzUuOTgwOTQgMjMuMTQzMyA1LjYyNzc0IDIyLjc2MTggNS4zNzQ0OCAyMi4zMTU2TDMuOTA1NzYgMTkuNzE5NEw1LjAyODE2IDE3Ljc3OEw1LjA4NjMgMTcuNzQyNkwxMC41MzY1IDE0LjQ1NjNDMTEuMzc4MyAxMy45MTAzIDEyLjAwNzcgMTMuNTg5MiAxMi42MDQzIDEzLjQ4ODFDMTIuNjE3OCAxMy40ODY5IDEyLjYzMTMgMTMuNDg2OSAxMi42NDQ4IDEzLjQ4ODFMMTIuNzYxIDEzLjQ3MjlMMTIuOTYzMyAxMy40NTc4SDEzLjA4NDZDMTMuMTgxOCAxMy40NjA0IDEzLjI3ODkgMTMuNDY4IDEzLjM3NTMgMTMuNDgwNUMxMy45OTQ3IDEzLjU2MzkgMTQuNjU3IDEzLjg3NDkgMTUuNTYyIDE0LjM5NTZMMjEuMjA5MyAxNy43NTUyTDIxLjI0MjIgMTcuNzc1NEwyMi4zNjk2IDE5LjY3OVoiIGZpbGw9InVybCgjcGFpbnQyX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGcgb3BhY2l0eT0iMC41Ij4KPHBhdGggZD0iTTE1LjU0MzYgMTQuMzkyNUMxMy4zOTk5IDEzLjE0MzcgMTIuNTk4NiAxMy4xMDU4IDEwLjUxODEgMTQuNDYwOEw1LjAwOTc3IDE3Ljc3MjNMMTAuNTE4MSAxNS4xNjZDMTIuNTk4NiAxMy44MDg2IDEzLjM5MjMgMTMuODU2NiAxNS41NDM2IDE1LjA5NTNMMjEuMjIxMyAxNy43NzQ5TDE1LjU0MzYgMTQuMzkyNVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPC9nPgo8cGF0aCBkPSJNMjUuNzkwNSAxMy42NTA3TDIyLjM0NDkgMTkuNzE3N0wyMi4zNzI3IDE5LjY2OTdMMjEuMjQwMiAxNy43NzM4TDEzLjE1MDkgMy42ODU3VjMuNzAzMzlMMTEuMDA5OCAwSDE3Ljk4OTNDMTguNTc4IDAuMDAxNjU0ODYgMTkuMTU1OCAwLjE1OTI1OCAxOS42NjM4IDAuNDU2NzY4QzIwLjE3MTcgMC43NTQyNzcgMjAuNTkxOCAxLjE4MTA3IDIwLjg4MTMgMS42OTM3TDI1Ljc5MDUgMTAuMzY0NEMyNi4wNzUgMTAuODY1MyAyNi4yMjQ2IDExLjQzMTUgMjYuMjI0NiAxMi4wMDc2QzI2LjIyNDYgMTIuNTgzNiAyNi4wNzUgMTMuMTQ5OCAyNS43OTA1IDEzLjY1MDdaIiBmaWxsPSJ1cmwoI3BhaW50NF9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0wLjQzNjAyMiAxMy42NTA3TDMuODg0MDkgMTkuNzE3N0wzLjg1NjI5IDE5LjY2OTdMNC45ODYyNiAxNy43NjYyTDEzLjA3NTYgMy42NzgxMVYzLjY5NTgxTDE1LjIyMTggMEg4LjIzOTY5QzcuNjUxMjYgMC4wMDEzMjA2IDcuMDczNzMgMC4xNTg4MDggNi41NjYxIDAuNDU2Mzc0QzYuMDU4NDYgMC43NTM5NCA1LjYzODkgMS4xODA5MiA1LjM1MDI4IDEuNjkzN0wwLjQzNjAyMiAxMC4zNjQ0QzAuMTUwMjg1IDEwLjg2NDkgMCAxMS40MzEzIDAgMTIuMDA3NkMwIDEyLjU4MzkgMC4xNTAyODUgMTMuMTUwMiAwLjQzNjAyMiAxMy42NTA3WiIgZmlsbD0idXJsKCNwYWludDVfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBvcGFjaXR5PSIwLjUxIiBkPSJNMTUuMjIyIDBMMTMuMTEzOCAzLjY2OEwxMy41MDU2IDQuMjkyNEwxNS4yMjIgMFoiIGZpbGw9InVybCgjcGFpbnQ2X2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjIuNTg0OTgiIHkxPSI2IiB4Mj0iMjEuNDUzNCIgeTI9IjE3LjI4NTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDFfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iNi44ODUwMyIgeTE9IjE0LjU0MTkiIHgyPSI5LjYwMjY5IiB5Mj0iMjEuMTA5MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMTJCODg2Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQyNEFERiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50Ml9saW5lYXJfMzY3NTlfNzY3ODUiIHgxPSI2LjAxNzk4IiB5MT0iMTYuMDkzMSIgeDI9IjE1LjM1ODkiIHkyPSIyNi42MDYzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjYuODY0MzIiIHkxPSIxNC41MzE0IiB4Mj0iOS41OTczOCIgeTI9IjIxLjExNDciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTIuNzUwMyIgeTE9IjQuOTI5NDMiIHgyPSIyNi43NTUiIHkyPSIxMS44NzM0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ1X2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjEuNzQxMzMiIHkxPSI0LjkyOTQzIiB4Mj0iMTUuNzQ5OSIgeTI9IjExLjg3ODUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDZfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTMuMzU1IiB5MT0iMS4wNzMxIiB4Mj0iMTUuNTUzNiIgeTI9IjEuNzY3MDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K" alt="">
+    <p class="dl-text"><b>下载 Ave App</b><span>交易 $QRL、看榜单、进社群</span></p>
+    <a class="dl-btn" id="dl-btn" href="https://ave.ai/download" target="_blank" rel="noopener noreferrer">下载 App</a>
+    <button class="dl-close" id="dl-close" type="button" aria-label="关闭">×</button>
+  </div></div>
+
+  <header class="topbar"><div class="wrap">
+    <a class="brand brand-ave" href="https://ave.ai/" target="_blank" rel="noopener noreferrer"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNyAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIyLjM2OTcgMTkuNjc3M0wyMS4yMzk3IDE3Ljc3MzdINS4wMDAzOUwxMy4xMzI3IDMuNzAzMzlMMTEuMDA5MiAwSDguMjY4OThDNy42ODA1NiAwLjAwMTMyMDYgNy4xMDMwMyAwLjE1ODgwOCA2LjU5NTM5IDAuNDU2Mzc0QzYuMDg3NzUgMC43NTM5NCA1LjY2ODIgMS4xODA5MiA1LjM3OTU4IDEuNjkzN0wwLjQ2NTMxOSAxMC4zNjQ0QzAuMTc5NTgyIDEwLjg2NDkgMC4wMjkyOTY5IDExLjQzMTMgMC4wMjkyOTY5IDEyLjAwNzZDMC4wMjkyOTY5IDEyLjU4MzkgMC4xNzk1ODIgMTMuMTUwMiAwLjQ2NTMxOSAxMy42NTA3TDMuOTA1ODEgMTkuNzE3N0w1LjM3OTU4IDIyLjMxNjRDNS42MzIxOSAyMi43NjIxIDUuOTg0NTYgMjMuMTQzNCA2LjQwOTA5IDIzLjQzMDJDNi44MzM2MiAyMy43MTcgNy4zMTg3OSAyMy45MDE2IDcuODI2NiAyMy45Njk3QzcuOTcyMzMgMjMuOTkgOC4xMTkzMSAyNC4wMDAxIDguMjY2NDYgMjRIMTcuOTg2M0MxOC41NzQ1IDI0LjAwMDMgMTkuMTUyMyAyMy44NDQ3IDE5LjY2MDggMjMuNTQ4OUMyMC4xNjkyIDIzLjI1MzIgMjAuNTkwMiAyMi44Mjc5IDIwLjg4MDcgMjIuMzE2NEwyMi4zNDQ0IDE5LjcxNzdMMjIuMzY5NyAxOS42NzczWiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBkPSJNMjEuMjM5NyAxNy43NzQ0SDUuMDMwNzZMNS4wOTkwMiAxNy43MzRMMTAuNTM5MSAxNC40NjI5QzExLjM3ODQgMTMuOTE2OSAxMi4wMTAzIDEzLjU5ODMgMTIuNjA0NCAxMy40OTQ3QzEyLjYxNzggMTMuNDkzNSAxMi42MzE0IDEzLjQ5MzUgMTIuNjQ0OCAxMy40OTQ3TDEyLjc2MTEgMTMuNDc5NUwxMi45NjM0IDEzLjQ2NDRIMTMuMDg0N0MxMy4xODE5IDEzLjQ2NyAxMy4yNzg5IDEzLjQ3NDYgMTMuMzc1NCAxMy40ODcxQzEzLjk5NDcgMTMuNTcwNSAxNC42NTk2IDEzLjg3ODkgMTUuNTY0NiAxNC40MDIyTDIxLjIwOTQgMTcuNzU0MkwyMS4yMzk3IDE3Ljc3NDRaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0yMi4zNjk2IDE5LjY3OUwyMi4zNDE4IDE5LjcyN0wyMC44NzU2IDIyLjMxNTZDMjAuNTg2MyAyMi44MjcgMjAuMTY2MyAyMy4yNTI0IDE5LjY1ODcgMjMuNTQ4MkMxOS4xNTEgMjMuODQ0IDE4LjU3MzggMjMuOTk5NiAxNy45ODYyIDIzLjk5OTJIOC4yNjY0MUM4LjExOTI3IDIzLjk5OTMgNy45NzIyOSAyMy45ODkyIDcuODI2NTUgMjMuOTY4OEM3LjMxNzkxIDIzLjkwMTQgNi44MzE4MSAyMy43MTcgNi40MDYzOCAyMy40MzAxQzUuOTgwOTQgMjMuMTQzMyA1LjYyNzc0IDIyLjc2MTggNS4zNzQ0OCAyMi4zMTU2TDMuOTA1NzYgMTkuNzE5NEw1LjAyODE2IDE3Ljc3OEw1LjA4NjMgMTcuNzQyNkwxMC41MzY1IDE0LjQ1NjNDMTEuMzc4MyAxMy45MTAzIDEyLjAwNzcgMTMuNTg5MiAxMi42MDQzIDEzLjQ4ODFDMTIuNjE3OCAxMy40ODY5IDEyLjYzMTMgMTMuNDg2OSAxMi42NDQ4IDEzLjQ4ODFMMTIuNzYxIDEzLjQ3MjlMMTIuOTYzMyAxMy40NTc4SDEzLjA4NDZDMTMuMTgxOCAxMy40NjA0IDEzLjI3ODkgMTMuNDY4IDEzLjM3NTMgMTMuNDgwNUMxMy45OTQ3IDEzLjU2MzkgMTQuNjU3IDEzLjg3NDkgMTUuNTYyIDE0LjM5NTZMMjEuMjA5MyAxNy43NTUyTDIxLjI0MjIgMTcuNzc1NEwyMi4zNjk2IDE5LjY3OVoiIGZpbGw9InVybCgjcGFpbnQyX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGcgb3BhY2l0eT0iMC41Ij4KPHBhdGggZD0iTTE1LjU0MzYgMTQuMzkyNUMxMy4zOTk5IDEzLjE0MzcgMTIuNTk4NiAxMy4xMDU4IDEwLjUxODEgMTQuNDYwOEw1LjAwOTc3IDE3Ljc3MjNMMTAuNTE4MSAxNS4xNjZDMTIuNTk4NiAxMy44MDg2IDEzLjM5MjMgMTMuODU2NiAxNS41NDM2IDE1LjA5NTNMMjEuMjIxMyAxNy43NzQ5TDE1LjU0MzYgMTQuMzkyNVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPC9nPgo8cGF0aCBkPSJNMjUuNzkwNSAxMy42NTA3TDIyLjM0NDkgMTkuNzE3N0wyMi4zNzI3IDE5LjY2OTdMMjEuMjQwMiAxNy43NzM4TDEzLjE1MDkgMy42ODU3VjMuNzAzMzlMMTEuMDA5OCAwSDE3Ljk4OTNDMTguNTc4IDAuMDAxNjU0ODYgMTkuMTU1OCAwLjE1OTI1OCAxOS42NjM4IDAuNDU2NzY4QzIwLjE3MTcgMC43NTQyNzcgMjAuNTkxOCAxLjE4MTA3IDIwLjg4MTMgMS42OTM3TDI1Ljc5MDUgMTAuMzY0NEMyNi4wNzUgMTAuODY1MyAyNi4yMjQ2IDExLjQzMTUgMjYuMjI0NiAxMi4wMDc2QzI2LjIyNDYgMTIuNTgzNiAyNi4wNzUgMTMuMTQ5OCAyNS43OTA1IDEzLjY1MDdaIiBmaWxsPSJ1cmwoI3BhaW50NF9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0wLjQzNjAyMiAxMy42NTA3TDMuODg0MDkgMTkuNzE3N0wzLjg1NjI5IDE5LjY2OTdMNC45ODYyNiAxNy43NjYyTDEzLjA3NTYgMy42NzgxMVYzLjY5NTgxTDE1LjIyMTggMEg4LjIzOTY5QzcuNjUxMjYgMC4wMDEzMjA2IDcuMDczNzMgMC4xNTg4MDggNi41NjYxIDAuNDU2Mzc0QzYuMDU4NDYgMC43NTM5NCA1LjYzODkgMS4xODA5MiA1LjM1MDI4IDEuNjkzN0wwLjQzNjAyMiAxMC4zNjQ0QzAuMTUwMjg1IDEwLjg2NDkgMCAxMS40MzEzIDAgMTIuMDA3NkMwIDEyLjU4MzkgMC4xNTAyODUgMTMuMTUwMiAwLjQzNjAyMiAxMy42NTA3WiIgZmlsbD0idXJsKCNwYWludDVfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBvcGFjaXR5PSIwLjUxIiBkPSJNMTUuMjIyIDBMMTMuMTEzOCAzLjY2OEwxMy41MDU2IDQuMjkyNEwxNS4yMjIgMFoiIGZpbGw9InVybCgjcGFpbnQ2X2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjIuNTg0OTgiIHkxPSI2IiB4Mj0iMjEuNDUzNCIgeTI9IjE3LjI4NTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDFfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iNi44ODUwMyIgeTE9IjE0LjU0MTkiIHgyPSI5LjYwMjY5IiB5Mj0iMjEuMTA5MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMTJCODg2Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQyNEFERiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50Ml9saW5lYXJfMzY3NTlfNzY3ODUiIHgxPSI2LjAxNzk4IiB5MT0iMTYuMDkzMSIgeDI9IjE1LjM1ODkiIHkyPSIyNi42MDYzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjYuODY0MzIiIHkxPSIxNC41MzE0IiB4Mj0iOS41OTczOCIgeTI9IjIxLjExNDciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTIuNzUwMyIgeTE9IjQuOTI5NDMiIHgyPSIyNi43NTUiIHkyPSIxMS44NzM0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ1X2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjEuNzQxMzMiIHkxPSI0LjkyOTQzIiB4Mj0iMTUuNzQ5OSIgeTI9IjExLjg3ODUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDZfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTMuMzU1IiB5MT0iMS4wNzMxIiB4Mj0iMTUuNTUzNiIgeTI9IjEuNzY3MDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K" alt="">Ave.ai</a>
+    <span class="cross" aria-hidden="true">×</span>
+    <a class="brand brand-qrl" href="https://www.fairmint.dev/" target="_blank" rel="noopener noreferrer"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im1hcmsiIHgxPSI1IiB5MT0iNSIgeDI9IjU4IiB5Mj0iNTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI2Q5YzRmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5MTY0ZmMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJ1cmwoI21hcmspIi8+CiAgPHBhdGggZD0iTTE4IDI4YzAtOS4zIDYuNi0xNSAxNi0xNWgxNWMwIDkuNS02LjMgMTUtMTUuOCAxNUgxOFoiIGZpbGw9IiMwOTA2MGUiLz4KICA8cGF0aCBkPSJNMTggNTFWMzkuNUMxOCAzMSAyNCAyNyAzMiAyN2g2YzAgOC41LTQuNiAxNC0xMyAxNHYyLjZDMjUgNDguMyAyMi41IDUxIDE4IDUxWiIgZmlsbD0iIzA5MDYwZSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iNDUiIHI9IjciIGZpbGw9IiMwOTA2MGUiLz4KPC9zdmc+Cg==" alt="">$QRL</a>
+    <nav class="topnav" aria-label="活动导航"><a href="#tokens">参赛代币</a><a href="#rewards">奖励分配</a><a href="#leaderboard">实时榜单</a><a href="#rules">参赛规则</a><a href="https://x.com/FairMint_Dev" target="_blank" rel="noopener noreferrer">X ↗</a></nav>
+    <a class="lang-switch" href="../" data-lang="en">EN</a>
+  </div></header>
+
+  <main id="main">
+  <section class="hero-band" aria-labelledby="event-title"><div class="wrap hero">
+    <div>
+      <p class="hero-partners"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNyAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIyLjM2OTcgMTkuNjc3M0wyMS4yMzk3IDE3Ljc3MzdINS4wMDAzOUwxMy4xMzI3IDMuNzAzMzlMMTEuMDA5MiAwSDguMjY4OThDNy42ODA1NiAwLjAwMTMyMDYgNy4xMDMwMyAwLjE1ODgwOCA2LjU5NTM5IDAuNDU2Mzc0QzYuMDg3NzUgMC43NTM5NCA1LjY2ODIgMS4xODA5MiA1LjM3OTU4IDEuNjkzN0wwLjQ2NTMxOSAxMC4zNjQ0QzAuMTc5NTgyIDEwLjg2NDkgMC4wMjkyOTY5IDExLjQzMTMgMC4wMjkyOTY5IDEyLjAwNzZDMC4wMjkyOTY5IDEyLjU4MzkgMC4xNzk1ODIgMTMuMTUwMiAwLjQ2NTMxOSAxMy42NTA3TDMuOTA1ODEgMTkuNzE3N0w1LjM3OTU4IDIyLjMxNjRDNS42MzIxOSAyMi43NjIxIDUuOTg0NTYgMjMuMTQzNCA2LjQwOTA5IDIzLjQzMDJDNi44MzM2MiAyMy43MTcgNy4zMTg3OSAyMy45MDE2IDcuODI2NiAyMy45Njk3QzcuOTcyMzMgMjMuOTkgOC4xMTkzMSAyNC4wMDAxIDguMjY2NDYgMjRIMTcuOTg2M0MxOC41NzQ1IDI0LjAwMDMgMTkuMTUyMyAyMy44NDQ3IDE5LjY2MDggMjMuNTQ4OUMyMC4xNjkyIDIzLjI1MzIgMjAuNTkwMiAyMi44Mjc5IDIwLjg4MDcgMjIuMzE2NEwyMi4zNDQ0IDE5LjcxNzdMMjIuMzY5NyAxOS42NzczWiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBkPSJNMjEuMjM5NyAxNy43NzQ0SDUuMDMwNzZMNS4wOTkwMiAxNy43MzRMMTAuNTM5MSAxNC40NjI5QzExLjM3ODQgMTMuOTE2OSAxMi4wMTAzIDEzLjU5ODMgMTIuNjA0NCAxMy40OTQ3QzEyLjYxNzggMTMuNDkzNSAxMi42MzE0IDEzLjQ5MzUgMTIuNjQ0OCAxMy40OTQ3TDEyLjc2MTEgMTMuNDc5NUwxMi45NjM0IDEzLjQ2NDRIMTMuMDg0N0MxMy4xODE5IDEzLjQ2NyAxMy4yNzg5IDEzLjQ3NDYgMTMuMzc1NCAxMy40ODcxQzEzLjk5NDcgMTMuNTcwNSAxNC42NTk2IDEzLjg3ODkgMTUuNTY0NiAxNC40MDIyTDIxLjIwOTQgMTcuNzU0MkwyMS4yMzk3IDE3Ljc3NDRaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0yMi4zNjk2IDE5LjY3OUwyMi4zNDE4IDE5LjcyN0wyMC44NzU2IDIyLjMxNTZDMjAuNTg2MyAyMi44MjcgMjAuMTY2MyAyMy4yNTI0IDE5LjY1ODcgMjMuNTQ4MkMxOS4xNTEgMjMuODQ0IDE4LjU3MzggMjMuOTk5NiAxNy45ODYyIDIzLjk5OTJIOC4yNjY0MUM4LjExOTI3IDIzLjk5OTMgNy45NzIyOSAyMy45ODkyIDcuODI2NTUgMjMuOTY4OEM3LjMxNzkxIDIzLjkwMTQgNi44MzE4MSAyMy43MTcgNi40MDYzOCAyMy40MzAxQzUuOTgwOTQgMjMuMTQzMyA1LjYyNzc0IDIyLjc2MTggNS4zNzQ0OCAyMi4zMTU2TDMuOTA1NzYgMTkuNzE5NEw1LjAyODE2IDE3Ljc3OEw1LjA4NjMgMTcuNzQyNkwxMC41MzY1IDE0LjQ1NjNDMTEuMzc4MyAxMy45MTAzIDEyLjAwNzcgMTMuNTg5MiAxMi42MDQzIDEzLjQ4ODFDMTIuNjE3OCAxMy40ODY5IDEyLjYzMTMgMTMuNDg2OSAxMi42NDQ4IDEzLjQ4ODFMMTIuNzYxIDEzLjQ3MjlMMTIuOTYzMyAxMy40NTc4SDEzLjA4NDZDMTMuMTgxOCAxMy40NjA0IDEzLjI3ODkgMTMuNDY4IDEzLjM3NTMgMTMuNDgwNUMxMy45OTQ3IDEzLjU2MzkgMTQuNjU3IDEzLjg3NDkgMTUuNTYyIDE0LjM5NTZMMjEuMjA5MyAxNy43NTUyTDIxLjI0MjIgMTcuNzc1NEwyMi4zNjk2IDE5LjY3OVoiIGZpbGw9InVybCgjcGFpbnQyX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGcgb3BhY2l0eT0iMC41Ij4KPHBhdGggZD0iTTE1LjU0MzYgMTQuMzkyNUMxMy4zOTk5IDEzLjE0MzcgMTIuNTk4NiAxMy4xMDU4IDEwLjUxODEgMTQuNDYwOEw1LjAwOTc3IDE3Ljc3MjNMMTAuNTE4MSAxNS4xNjZDMTIuNTk4NiAxMy44MDg2IDEzLjM5MjMgMTMuODU2NiAxNS41NDM2IDE1LjA5NTNMMjEuMjIxMyAxNy43NzQ5TDE1LjU0MzYgMTQuMzkyNVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPC9nPgo8cGF0aCBkPSJNMjUuNzkwNSAxMy42NTA3TDIyLjM0NDkgMTkuNzE3N0wyMi4zNzI3IDE5LjY2OTdMMjEuMjQwMiAxNy43NzM4TDEzLjE1MDkgMy42ODU3VjMuNzAzMzlMMTEuMDA5OCAwSDE3Ljk4OTNDMTguNTc4IDAuMDAxNjU0ODYgMTkuMTU1OCAwLjE1OTI1OCAxOS42NjM4IDAuNDU2NzY4QzIwLjE3MTcgMC43NTQyNzcgMjAuNTkxOCAxLjE4MTA3IDIwLjg4MTMgMS42OTM3TDI1Ljc5MDUgMTAuMzY0NEMyNi4wNzUgMTAuODY1MyAyNi4yMjQ2IDExLjQzMTUgMjYuMjI0NiAxMi4wMDc2QzI2LjIyNDYgMTIuNTgzNiAyNi4wNzUgMTMuMTQ5OCAyNS43OTA1IDEzLjY1MDdaIiBmaWxsPSJ1cmwoI3BhaW50NF9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0wLjQzNjAyMiAxMy42NTA3TDMuODg0MDkgMTkuNzE3N0wzLjg1NjI5IDE5LjY2OTdMNC45ODYyNiAxNy43NjYyTDEzLjA3NTYgMy42NzgxMVYzLjY5NTgxTDE1LjIyMTggMEg4LjIzOTY5QzcuNjUxMjYgMC4wMDEzMjA2IDcuMDczNzMgMC4xNTg4MDggNi41NjYxIDAuNDU2Mzc0QzYuMDU4NDYgMC43NTM5NCA1LjYzODkgMS4xODA5MiA1LjM1MDI4IDEuNjkzN0wwLjQzNjAyMiAxMC4zNjQ0QzAuMTUwMjg1IDEwLjg2NDkgMCAxMS40MzEzIDAgMTIuMDA3NkMwIDEyLjU4MzkgMC4xNTAyODUgMTMuMTUwMiAwLjQzNjAyMiAxMy42NTA3WiIgZmlsbD0idXJsKCNwYWludDVfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBvcGFjaXR5PSIwLjUxIiBkPSJNMTUuMjIyIDBMMTMuMTEzOCAzLjY2OEwxMy41MDU2IDQuMjkyNEwxNS4yMjIgMFoiIGZpbGw9InVybCgjcGFpbnQ2X2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjIuNTg0OTgiIHkxPSI2IiB4Mj0iMjEuNDUzNCIgeTI9IjE3LjI4NTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDFfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iNi44ODUwMyIgeTE9IjE0LjU0MTkiIHgyPSI5LjYwMjY5IiB5Mj0iMjEuMTA5MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMTJCODg2Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQyNEFERiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50Ml9saW5lYXJfMzY3NTlfNzY3ODUiIHgxPSI2LjAxNzk4IiB5MT0iMTYuMDkzMSIgeDI9IjE1LjM1ODkiIHkyPSIyNi42MDYzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjYuODY0MzIiIHkxPSIxNC41MzE0IiB4Mj0iOS41OTczOCIgeTI9IjIxLjExNDciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTIuNzUwMyIgeTE9IjQuOTI5NDMiIHgyPSIyNi43NTUiIHkyPSIxMS44NzM0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ1X2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjEuNzQxMzMiIHkxPSI0LjkyOTQzIiB4Mj0iMTUuNzQ5OSIgeTI9IjExLjg3ODUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDZfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTMuMzU1IiB5MT0iMS4wNzMxIiB4Mj0iMTUuNTUzNiIgeTI9IjEuNzY3MDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K" width="24" height="21" alt="">Ave <span class="x">×</span> <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im1hcmsiIHgxPSI1IiB5MT0iNSIgeDI9IjU4IiB5Mj0iNTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI2Q5YzRmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5MTY0ZmMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJ1cmwoI21hcmspIi8+CiAgPHBhdGggZD0iTTE4IDI4YzAtOS4zIDYuNi0xNSAxNi0xNWgxNWMwIDkuNS02LjMgMTUtMTUuOCAxNUgxOFoiIGZpbGw9IiMwOTA2MGUiLz4KICA8cGF0aCBkPSJNMTggNTFWMzkuNUMxOCAzMSAyNCAyNyAzMiAyN2g2YzAgOC41LTQuNiAxNC0xMyAxNHYyLjZDMjUgNDguMyAyMi41IDUxIDE4IDUxWiIgZmlsbD0iIzA5MDYwZSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iNDUiIHI9IjciIGZpbGw9IiMwOTA2MGUiLz4KPC9zdmc+Cg==" width="24" height="24" alt="" style="border-radius:6px">$QRL</p>
+      <h1 id="event-title">交易大赛</h1>
+      <p class="hero-pool"><b>20,000</b><span>U 总奖池</span></p>
+      <p class="hero-time"><em>活动时间</em><span id="event-range">即将公布</span></p>
+      <p class="hero-min"><b>2% 交易税全部补回</b>，买入和卖出都补</p>
+      <div class="actions"><a class="btn btn-cta" href="https://ave.ai/token/0x4ff46e8b9e221774b111ba87afbb12bca5b97777-bsc" data-token="0x4ff46e8b9e221774b111ba87afbb12bca5b97777" data-symbol="QRL" target="_blank" rel="noopener noreferrer">去交易 ↗</a><a class="btn btn-ghost hero-detail" href="#rewards">查看活动详情 ↓</a></div>
+      <p class="share-row" id="share-row" hidden><button type="button" class="share-link" data-share><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/></svg><span id="share-text">复制活动链接</span></button></p>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <span class="ave-chip"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNyAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIyLjM2OTcgMTkuNjc3M0wyMS4yMzk3IDE3Ljc3MzdINS4wMDAzOUwxMy4xMzI3IDMuNzAzMzlMMTEuMDA5MiAwSDguMjY4OThDNy42ODA1NiAwLjAwMTMyMDYgNy4xMDMwMyAwLjE1ODgwOCA2LjU5NTM5IDAuNDU2Mzc0QzYuMDg3NzUgMC43NTM5NCA1LjY2ODIgMS4xODA5MiA1LjM3OTU4IDEuNjkzN0wwLjQ2NTMxOSAxMC4zNjQ0QzAuMTc5NTgyIDEwLjg2NDkgMC4wMjkyOTY5IDExLjQzMTMgMC4wMjkyOTY5IDEyLjAwNzZDMC4wMjkyOTY5IDEyLjU4MzkgMC4xNzk1ODIgMTMuMTUwMiAwLjQ2NTMxOSAxMy42NTA3TDMuOTA1ODEgMTkuNzE3N0w1LjM3OTU4IDIyLjMxNjRDNS42MzIxOSAyMi43NjIxIDUuOTg0NTYgMjMuMTQzNCA2LjQwOTA5IDIzLjQzMDJDNi44MzM2MiAyMy43MTcgNy4zMTg3OSAyMy45MDE2IDcuODI2NiAyMy45Njk3QzcuOTcyMzMgMjMuOTkgOC4xMTkzMSAyNC4wMDAxIDguMjY2NDYgMjRIMTcuOTg2M0MxOC41NzQ1IDI0LjAwMDMgMTkuMTUyMyAyMy44NDQ3IDE5LjY2MDggMjMuNTQ4OUMyMC4xNjkyIDIzLjI1MzIgMjAuNTkwMiAyMi44Mjc5IDIwLjg4MDcgMjIuMzE2NEwyMi4zNDQ0IDE5LjcxNzdMMjIuMzY5NyAxOS42NzczWiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBkPSJNMjEuMjM5NyAxNy43NzQ0SDUuMDMwNzZMNS4wOTkwMiAxNy43MzRMMTAuNTM5MSAxNC40NjI5QzExLjM3ODQgMTMuOTE2OSAxMi4wMTAzIDEzLjU5ODMgMTIuNjA0NCAxMy40OTQ3QzEyLjYxNzggMTMuNDkzNSAxMi42MzE0IDEzLjQ5MzUgMTIuNjQ0OCAxMy40OTQ3TDEyLjc2MTEgMTMuNDc5NUwxMi45NjM0IDEzLjQ2NDRIMTMuMDg0N0MxMy4xODE5IDEzLjQ2NyAxMy4yNzg5IDEzLjQ3NDYgMTMuMzc1NCAxMy40ODcxQzEzLjk5NDcgMTMuNTcwNSAxNC42NTk2IDEzLjg3ODkgMTUuNTY0NiAxNC40MDIyTDIxLjIwOTQgMTcuNzU0MkwyMS4yMzk3IDE3Ljc3NDRaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0yMi4zNjk2IDE5LjY3OUwyMi4zNDE4IDE5LjcyN0wyMC44NzU2IDIyLjMxNTZDMjAuNTg2MyAyMi44MjcgMjAuMTY2MyAyMy4yNTI0IDE5LjY1ODcgMjMuNTQ4MkMxOS4xNTEgMjMuODQ0IDE4LjU3MzggMjMuOTk5NiAxNy45ODYyIDIzLjk5OTJIOC4yNjY0MUM4LjExOTI3IDIzLjk5OTMgNy45NzIyOSAyMy45ODkyIDcuODI2NTUgMjMuOTY4OEM3LjMxNzkxIDIzLjkwMTQgNi44MzE4MSAyMy43MTcgNi40MDYzOCAyMy40MzAxQzUuOTgwOTQgMjMuMTQzMyA1LjYyNzc0IDIyLjc2MTggNS4zNzQ0OCAyMi4zMTU2TDMuOTA1NzYgMTkuNzE5NEw1LjAyODE2IDE3Ljc3OEw1LjA4NjMgMTcuNzQyNkwxMC41MzY1IDE0LjQ1NjNDMTEuMzc4MyAxMy45MTAzIDEyLjAwNzcgMTMuNTg5MiAxMi42MDQzIDEzLjQ4ODFDMTIuNjE3OCAxMy40ODY5IDEyLjYzMTMgMTMuNDg2OSAxMi42NDQ4IDEzLjQ4ODFMMTIuNzYxIDEzLjQ3MjlMMTIuOTYzMyAxMy40NTc4SDEzLjA4NDZDMTMuMTgxOCAxMy40NjA0IDEzLjI3ODkgMTMuNDY4IDEzLjM3NTMgMTMuNDgwNUMxMy45OTQ3IDEzLjU2MzkgMTQuNjU3IDEzLjg3NDkgMTUuNTYyIDE0LjM5NTZMMjEuMjA5MyAxNy43NTUyTDIxLjI0MjIgMTcuNzc1NEwyMi4zNjk2IDE5LjY3OVoiIGZpbGw9InVybCgjcGFpbnQyX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGcgb3BhY2l0eT0iMC41Ij4KPHBhdGggZD0iTTE1LjU0MzYgMTQuMzkyNUMxMy4zOTk5IDEzLjE0MzcgMTIuNTk4NiAxMy4xMDU4IDEwLjUxODEgMTQuNDYwOEw1LjAwOTc3IDE3Ljc3MjNMMTAuNTE4MSAxNS4xNjZDMTIuNTk4NiAxMy44MDg2IDEzLjM5MjMgMTMuODU2NiAxNS41NDM2IDE1LjA5NTNMMjEuMjIxMyAxNy43NzQ5TDE1LjU0MzYgMTQuMzkyNVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPC9nPgo8cGF0aCBkPSJNMjUuNzkwNSAxMy42NTA3TDIyLjM0NDkgMTkuNzE3N0wyMi4zNzI3IDE5LjY2OTdMMjEuMjQwMiAxNy43NzM4TDEzLjE1MDkgMy42ODU3VjMuNzAzMzlMMTEuMDA5OCAwSDE3Ljk4OTNDMTguNTc4IDAuMDAxNjU0ODYgMTkuMTU1OCAwLjE1OTI1OCAxOS42NjM4IDAuNDU2NzY4QzIwLjE3MTcgMC43NTQyNzcgMjAuNTkxOCAxLjE4MTA3IDIwLjg4MTMgMS42OTM3TDI1Ljc5MDUgMTAuMzY0NEMyNi4wNzUgMTAuODY1MyAyNi4yMjQ2IDExLjQzMTUgMjYuMjI0NiAxMi4wMDc2QzI2LjIyNDYgMTIuNTgzNiAyNi4wNzUgMTMuMTQ5OCAyNS43OTA1IDEzLjY1MDdaIiBmaWxsPSJ1cmwoI3BhaW50NF9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0wLjQzNjAyMiAxMy42NTA3TDMuODg0MDkgMTkuNzE3N0wzLjg1NjI5IDE5LjY2OTdMNC45ODYyNiAxNy43NjYyTDEzLjA3NTYgMy42NzgxMVYzLjY5NTgxTDE1LjIyMTggMEg4LjIzOTY5QzcuNjUxMjYgMC4wMDEzMjA2IDcuMDczNzMgMC4xNTg4MDggNi41NjYxIDAuNDU2Mzc0QzYuMDU4NDYgMC43NTM5NCA1LjYzODkgMS4xODA5MiA1LjM1MDI4IDEuNjkzN0wwLjQzNjAyMiAxMC4zNjQ0QzAuMTUwMjg1IDEwLjg2NDkgMCAxMS40MzEzIDAgMTIuMDA3NkMwIDEyLjU4MzkgMC4xNTAyODUgMTMuMTUwMiAwLjQzNjAyMiAxMy42NTA3WiIgZmlsbD0idXJsKCNwYWludDVfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBvcGFjaXR5PSIwLjUxIiBkPSJNMTUuMjIyIDBMMTMuMTEzOCAzLjY2OEwxMy41MDU2IDQuMjkyNEwxNS4yMjIgMFoiIGZpbGw9InVybCgjcGFpbnQ2X2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjIuNTg0OTgiIHkxPSI2IiB4Mj0iMjEuNDUzNCIgeTI9IjE3LjI4NTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDFfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iNi44ODUwMyIgeTE9IjE0LjU0MTkiIHgyPSI5LjYwMjY5IiB5Mj0iMjEuMTA5MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMTJCODg2Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQyNEFERiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50Ml9saW5lYXJfMzY3NTlfNzY3ODUiIHgxPSI2LjAxNzk4IiB5MT0iMTYuMDkzMSIgeDI9IjE1LjM1ODkiIHkyPSIyNi42MDYzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjYuODY0MzIiIHkxPSIxNC41MzE0IiB4Mj0iOS41OTczOCIgeTI9IjIxLjExNDciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTIuNzUwMyIgeTE9IjQuOTI5NDMiIHgyPSIyNi43NTUiIHkyPSIxMS44NzM0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ1X2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjEuNzQxMzMiIHkxPSI0LjkyOTQzIiB4Mj0iMTUuNzQ5OSIgeTI9IjExLjg3ODUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDZfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTMuMzU1IiB5MT0iMS4wNzMxIiB4Mj0iMTUuNTUzNiIgeTI9IjEuNzY3MDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K" alt="">Ave.ai</span>
+      <img class="mark" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im1hcmsiIHgxPSI1IiB5MT0iNSIgeDI9IjU4IiB5Mj0iNTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI2Q5YzRmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5MTY0ZmMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJ1cmwoI21hcmspIi8+CiAgPHBhdGggZD0iTTE4IDI4YzAtOS4zIDYuNi0xNSAxNi0xNWgxNWMwIDkuNS02LjMgMTUtMTUuOCAxNUgxOFoiIGZpbGw9IiMwOTA2MGUiLz4KICA8cGF0aCBkPSJNMTggNTFWMzkuNUMxOCAzMSAyNCAyNyAzMiAyN2g2YzAgOC41LTQuNiAxNC0xMyAxNHYyLjZDMjUgNDguMyAyMi41IDUxIDE4IDUxWiIgZmlsbD0iIzA5MDYwZSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iNDUiIHI9IjciIGZpbGw9IiMwOTA2MGUiLz4KPC9zdmc+Cg==" alt="">
+      <span class="chain-chip">BNB Chain</span>
+    </div>
+  </div></section>
+
+  <div class="wrap content">
+
+    <section id="me" class="panel me" aria-labelledby="me-title" hidden>
+      <div class="me-top"><h2 id="me-title">我的数据</h2><span class="me-chip" id="me-chip" hidden></span><span class="me-wallet" id="me-wallet" hidden><span id="me-addr"></span><button type="button" id="me-change">换个钱包</button></span></div>
+      <form class="me-form" id="me-form"><p id="me-msg">在 Ave App 内打开会自动识别钱包；也可以粘贴钱包地址，查看交易额、预计奖励和补税。</p><input id="me-input" aria-label="钱包地址" placeholder="0x…" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60"><button class="btn btn-cta" type="submit">查询</button></form>
+      <div class="me-grid" id="me-data" hidden>
+        <div>
+          <span class="me-label">预计奖励</span><b class="me-reward" id="me-reward">—</b>
+          <dl class="me-stats"><div><dt>我的有效交易额</dt><dd id="me-volume">—</dd></div><div><dt>当前排名</dt><dd id="me-rank">—</dd></div><div><dt>上榜最低交易额</dt><dd id="me-floor">—</dd></div><div class="tax"><dt>预计补税（另发）</dt><dd id="me-tax">—</dd></div></dl>
+          <p class="me-next" id="me-next" hidden></p>
+          <p class="me-small" id="me-small"></p>
+        </div>
+        <ul class="me-items" id="me-items"></ul>
+      </div>
+    </section>
+
+    <section id="tokens" class="panel" aria-labelledby="tokens-title">
+      <div class="panel-head"><div><h2 id="tokens-title">参赛代币</h2><p>BNB Chain · 仅 $QRL 一个代币</p></div><a class="head-link" href="https://www.fairmint.dev/" target="_blank" rel="noopener noreferrer">项目官网 ↗</a></div>
+      <div class="panel-body">
+        <p class="scope-note"><span>只统计登录 Ave 账户后，在 <b>PancakeSwap V2</b> 主池完成的 $QRL 交易。交易前请核对合约地址，谨防同名代币。</span></p>
+        <div class="coin"><img src="data:image/jpeg;base64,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" alt=""><div><h3>$QRL</h3><p>Quantum-Resistant Launchpad · FairMint</p><code>0x4ff46e8b9e221774b111ba87afbb12bca5b97777</code></div><div class="coin-btns"><a class="btn btn-cta" href="https://ave.ai/token/0x4ff46e8b9e221774b111ba87afbb12bca5b97777-bsc" data-token="0x4ff46e8b9e221774b111ba87afbb12bca5b97777" data-symbol="QRL" target="_blank" rel="noopener noreferrer">去 Ave 交易 ↗</a><button type="button" class="btn btn-ghost" data-copy="0x4ff46e8b9e221774b111ba87afbb12bca5b97777">复制合约</button></div></div>
+      </div>
+    </section>
+
+    <section id="rewards" class="panel" aria-labelledby="rewards-title">
+      <div class="panel-head"><div><h2 id="rewards-title">奖励分配</h2><p>符合条件可同时领取，交易税另外补回</p></div></div>
+      <div class="panel-body">
+        <div class="overview">
+          <div class="ov"><small>奖励一</small><h3>交易量排行榜</h3><b>10,000 U</b><p>有效交易额满 500 U，前 50 名</p></div>
+          <div class="ov"><small>奖励二</small><h3>达标平分池</h3><b>5,000 U</b><p>有效交易额满 200 U 平分</p></div>
+          <div class="ov"><small>奖励三</small><h3>Ave 社群激励</h3><b>5,000 U</b><p>进 $QRL 官方社群并交易满 50 U</p></div>
+          <div class="ov"><small>额外福利</small><h3>交易税补贴</h3><b>全部补回</b><p>不设交易额门槛和个人上限</p></div>
+        </div>
+
+        <div class="act" id="act-volume">
+          <div class="act-head"><span class="act-tag">奖励一</span><h3>交易量排行榜</h3><span class="amt">10,000 U</span></div>
+          <p class="act-desc">按活动期间的有效交易额（买入 + 卖出）从高到低排名，前 50 名且满 <strong>500 U</strong> 的用户按名次领奖，冠军独得 <strong>2,000 U</strong>。</p>
+          <div class="table-scroll"><table class="prize-table"><caption class="sr-only">交易量排行榜</caption>
+            <thead><tr><th scope="col">排名</th><th scope="col">单人奖励</th><th scope="col">名额</th><th scope="col">小计</th></tr></thead>
+            <tbody><tr><th scope="row">第 1 名</th><td>2,000<span class="unit">U</span></td><td>1</td><td>2,000<span class="unit">U</span></td></tr><tr><th scope="row">第 2 名</th><td>1,300<span class="unit">U</span></td><td>1</td><td>1,300<span class="unit">U</span></td></tr><tr><th scope="row">第 3 名</th><td>900<span class="unit">U</span></td><td>1</td><td>900<span class="unit">U</span></td></tr><tr><th scope="row">第 4–10 名</th><td>300<span class="unit">U</span></td><td>7</td><td>2,100<span class="unit">U</span></td></tr><tr><th scope="row">第 11–20 名</th><td>190<span class="unit">U</span></td><td>10</td><td>1,900<span class="unit">U</span></td></tr><tr><th scope="row">第 21–50 名</th><td>60<span class="unit">U</span></td><td>30</td><td>1,800<span class="unit">U</span></td></tr></tbody>
+            <tfoot><tr><th scope="row">合计</th><td>—</td><td>50</td><td>10,000<span class="unit">U</span></td></tr></tfoot>
+          </table></div>
+        </div>
+
+        <div class="act" id="act-pool">
+          <div class="act-head"><span class="act-tag">奖励二</span><h3>达标平分池</h3><span class="amt">5,000 U</span></div>
+          <p class="act-desc">活动期间有效交易额满 <strong>200 U</strong>，按达标人数平分 5,000 U。排行榜获奖用户也能参与。</p>
+          <div class="live" id="live-pool"><div><b class="live-n">—</b><span>当前达标人数</span></div><div><b class="live-each">—</b><span>按当前人数每人约得</span></div><p>开赛后实时更新，最终以活动结束后核验的人数为准</p></div>
+        </div>
+
+        <div class="act" id="community">
+          <div class="act-head"><span class="act-tag">奖励三</span><h3>Ave 社群激励</h3><span class="amt">5,000 U</span></div>
+          <p class="act-desc">加入 $QRL 在 Ave App 的官方社群，活动期间有效交易额满 <strong>50 U</strong>，且收官时仍在群内，按达标人数平分 5,000 U。</p>
+          <div class="live" id="live-community"><div><b class="live-n">—</b><span>当前达标人数</span></div><div><b class="live-each">—</b><span>按当前人数每人约得</span></div><p>开赛后实时更新，最终以活动结束后核验的人数为准</p></div>
+          <p class="join-pending">$QRL 官方 Ave 社群入口开赛前在此公布</p>
+        </div>
+
+        <div class="act" id="tax">
+          <div class="act-head"><span class="act-tag">额外福利</span><h3>交易税补贴</h3><span class="amt">全部补回</span></div>
+          <p class="act-desc">$QRL 买卖各收 <strong>2%</strong> 交易税。活动期间，用户通过 Ave 交易 $QRL 产生的税全部补回，与以上奖励分开计算。</p>
+          <div class="tax-eg"><div><span>例：买入</span><b>1,000 U</b></div><div><span>再卖出</span><b>950 U</b></div><div><span>补回税款</span><b>39 U</b></div></div>
+          <ul class="plain"><li>单笔不足 20 U 的交易不计入排名，税照常补回</li><li>因对敲、脚本刷量等被取消资格的账号不补</li><li>只补代币交易税，不含 Ave 手续费、流动性池手续费、Gas 和滑点</li></ul>
+        </div>
+
+        <p class="note">奖励和补税以 U 计价，按发放前 24 小时均价折算成等值 $QRL 发放。</p>
+      </div>
+    </section>
+
+    <section id="leaderboard" class="panel" aria-labelledby="board-title">
+      <div class="panel-head"><div><h2 id="board-title">实时榜单</h2><p>交易量排行榜 · 单笔满 20 U 计入</p></div></div>
+      <div class="board-meta"><span class="status" id="data-status" data-state="loading" role="status" aria-live="polite">开赛后公布</span><span>最近刷新：<time id="updated-at">—</time></span><span class="countdown" id="countdown" hidden></span></div>
+      <div class="empty" id="empty"><h3 id="empty-title">活动尚未开始</h3><p id="empty-desc">开赛后榜单自动更新，敬请关注。</p></div>
+      <div class="board-scroll" tabindex="0">
+        <table class="board-table" id="board-table">
+          <thead><tr><th scope="col">排名</th><th scope="col">钱包地址</th><th scope="col" class="num" id="col-metric">有效交易额</th><th scope="col" class="num">预计奖励</th></tr></thead>
+          <tbody id="board-body"></tbody>
+        </table>
+      </div>
+      <div class="board-foot"><span id="foot-volume">参与用户 <b id="trader-count">—</b> · 活动总交易额 <b id="total-volume">—</b></span><a href="#rewards">查看奖励分配</a></div>
+    </section>
+
+    <section id="participate" class="panel" aria-labelledby="participate-title">
+      <div class="panel-head"><div><h2 id="participate-title">参与方式</h2><p>无需报名，交易即自动参赛</p></div></div>
+      <div class="panel-body">
+        <ol class="steps">
+          <li><h3>准备 Ave 钱包</h3><p>下载 Ave App 并登录账户，BNB Chain 钱包里准备好 BNB 或 USDT</p></li>
+          <li><h3>交易 $QRL</h3><p>在 Ave 买入或卖出 $QRL，单笔满 20 U 自动计入排名</p></li>
+          <li><h3>加入官方社群</h3><p>进 $QRL 官方 Ave 社群，交易满 50 U 并留到收官，再分社群奖池</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="rules" class="panel" aria-labelledby="rules-title">
+      <div class="panel-head"><div><h2 id="rules-title">参赛规则</h2><p>请在参与前完整阅读</p></div></div>
+      <div class="panel-body rules">
+        <section><h3>有效交易</h3><ol><li>有效交易额 = 买入额 + 卖出额，单笔 <b>≥ 20 U</b> 才计入，按 Ave 账户合并统计</li><li>只统计活动期间登录 Ave 账户后，在 PancakeSwap V2 主池完成的 $QRL 交易</li><li>10 分钟内一买一卖且金额相差不超过 10% 的，不计入有效交易额</li></ol></section>
+        <section><h3>公平参赛</h3><ul><li>通过设备、IP、资金来源等核验为同一用户的多个账号，只保留奖励最高的一个</li><li>对敲、脚本批量交易等行为，核实后取消全部奖励和补税资格，名次不递补</li></ul></section>
+        <section><h3>奖励与补税发放</h3><ul><li>最终结果以活动结束后的核验为准，公示后 48 小时内发放至获奖钱包</li><li>金额以 U 计价，按发放前 24 小时均价折算成等值 $QRL</li></ul></section>
+        <section><h3>到账后</h3><ul><li>到账后的币价涨跌由用户自行承担，不二次补发</li><li>卖出奖励代币时产生的 2% 交易税和滑点，不在补贴范围内</li></ul></section>
+      </div>
+    </section>
+
+    <section class="notice" aria-labelledby="notice-title"><h2 id="notice-title">注意事项</h2><dl><div><dt>风险提示</dt><dd>$QRL 价格波动较大，流动性有限，大额交易滑点较高，请理性参与。</dd></div><div><dt>合规声明</dt><dd>用户需遵守当地法律法规，自行承担相关税务与合规责任。</dd></div><div><dt>活动解释</dt><dd>活动最终解释权归 Ave 所有。</dd></div></dl></section>
+  </div>
+  </main>
+
+  <footer><div class="wrap">
+    <a class="brand brand-ave" href="https://ave.ai/" target="_blank" rel="noopener noreferrer"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNyAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIyLjM2OTcgMTkuNjc3M0wyMS4yMzk3IDE3Ljc3MzdINS4wMDAzOUwxMy4xMzI3IDMuNzAzMzlMMTEuMDA5MiAwSDguMjY4OThDNy42ODA1NiAwLjAwMTMyMDYgNy4xMDMwMyAwLjE1ODgwOCA2LjU5NTM5IDAuNDU2Mzc0QzYuMDg3NzUgMC43NTM5NCA1LjY2ODIgMS4xODA5MiA1LjM3OTU4IDEuNjkzN0wwLjQ2NTMxOSAxMC4zNjQ0QzAuMTc5NTgyIDEwLjg2NDkgMC4wMjkyOTY5IDExLjQzMTMgMC4wMjkyOTY5IDEyLjAwNzZDMC4wMjkyOTY5IDEyLjU4MzkgMC4xNzk1ODIgMTMuMTUwMiAwLjQ2NTMxOSAxMy42NTA3TDMuOTA1ODEgMTkuNzE3N0w1LjM3OTU4IDIyLjMxNjRDNS42MzIxOSAyMi43NjIxIDUuOTg0NTYgMjMuMTQzNCA2LjQwOTA5IDIzLjQzMDJDNi44MzM2MiAyMy43MTcgNy4zMTg3OSAyMy45MDE2IDcuODI2NiAyMy45Njk3QzcuOTcyMzMgMjMuOTkgOC4xMTkzMSAyNC4wMDAxIDguMjY2NDYgMjRIMTcuOTg2M0MxOC41NzQ1IDI0LjAwMDMgMTkuMTUyMyAyMy44NDQ3IDE5LjY2MDggMjMuNTQ4OUMyMC4xNjkyIDIzLjI1MzIgMjAuNTkwMiAyMi44Mjc5IDIwLjg4MDcgMjIuMzE2NEwyMi4zNDQ0IDE5LjcxNzdMMjIuMzY5NyAxOS42NzczWiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBkPSJNMjEuMjM5NyAxNy43NzQ0SDUuMDMwNzZMNS4wOTkwMiAxNy43MzRMMTAuNTM5MSAxNC40NjI5QzExLjM3ODQgMTMuOTE2OSAxMi4wMTAzIDEzLjU5ODMgMTIuNjA0NCAxMy40OTQ3QzEyLjYxNzggMTMuNDkzNSAxMi42MzE0IDEzLjQ5MzUgMTIuNjQ0OCAxMy40OTQ3TDEyLjc2MTEgMTMuNDc5NUwxMi45NjM0IDEzLjQ2NDRIMTMuMDg0N0MxMy4xODE5IDEzLjQ2NyAxMy4yNzg5IDEzLjQ3NDYgMTMuMzc1NCAxMy40ODcxQzEzLjk5NDcgMTMuNTcwNSAxNC42NTk2IDEzLjg3ODkgMTUuNTY0NiAxNC40MDIyTDIxLjIwOTQgMTcuNzU0MkwyMS4yMzk3IDE3Ljc3NDRaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0yMi4zNjk2IDE5LjY3OUwyMi4zNDE4IDE5LjcyN0wyMC44NzU2IDIyLjMxNTZDMjAuNTg2MyAyMi44MjcgMjAuMTY2MyAyMy4yNTI0IDE5LjY1ODcgMjMuNTQ4MkMxOS4xNTEgMjMuODQ0IDE4LjU3MzggMjMuOTk5NiAxNy45ODYyIDIzLjk5OTJIOC4yNjY0MUM4LjExOTI3IDIzLjk5OTMgNy45NzIyOSAyMy45ODkyIDcuODI2NTUgMjMuOTY4OEM3LjMxNzkxIDIzLjkwMTQgNi44MzE4MSAyMy43MTcgNi40MDYzOCAyMy40MzAxQzUuOTgwOTQgMjMuMTQzMyA1LjYyNzc0IDIyLjc2MTggNS4zNzQ0OCAyMi4zMTU2TDMuOTA1NzYgMTkuNzE5NEw1LjAyODE2IDE3Ljc3OEw1LjA4NjMgMTcuNzQyNkwxMC41MzY1IDE0LjQ1NjNDMTEuMzc4MyAxMy45MTAzIDEyLjAwNzcgMTMuNTg5MiAxMi42MDQzIDEzLjQ4ODFDMTIuNjE3OCAxMy40ODY5IDEyLjYzMTMgMTMuNDg2OSAxMi42NDQ4IDEzLjQ4ODFMMTIuNzYxIDEzLjQ3MjlMMTIuOTYzMyAxMy40NTc4SDEzLjA4NDZDMTMuMTgxOCAxMy40NjA0IDEzLjI3ODkgMTMuNDY4IDEzLjM3NTMgMTMuNDgwNUMxMy45OTQ3IDEzLjU2MzkgMTQuNjU3IDEzLjg3NDkgMTUuNTYyIDE0LjM5NTZMMjEuMjA5MyAxNy43NTUyTDIxLjI0MjIgMTcuNzc1NEwyMi4zNjk2IDE5LjY3OVoiIGZpbGw9InVybCgjcGFpbnQyX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGcgb3BhY2l0eT0iMC41Ij4KPHBhdGggZD0iTTE1LjU0MzYgMTQuMzkyNUMxMy4zOTk5IDEzLjE0MzcgMTIuNTk4NiAxMy4xMDU4IDEwLjUxODEgMTQuNDYwOEw1LjAwOTc3IDE3Ljc3MjNMMTAuNTE4MSAxNS4xNjZDMTIuNTk4NiAxMy44MDg2IDEzLjM5MjMgMTMuODU2NiAxNS41NDM2IDE1LjA5NTNMMjEuMjIxMyAxNy43NzQ5TDE1LjU0MzYgMTQuMzkyNVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPC9nPgo8cGF0aCBkPSJNMjUuNzkwNSAxMy42NTA3TDIyLjM0NDkgMTkuNzE3N0wyMi4zNzI3IDE5LjY2OTdMMjEuMjQwMiAxNy43NzM4TDEzLjE1MDkgMy42ODU3VjMuNzAzMzlMMTEuMDA5OCAwSDE3Ljk4OTNDMTguNTc4IDAuMDAxNjU0ODYgMTkuMTU1OCAwLjE1OTI1OCAxOS42NjM4IDAuNDU2NzY4QzIwLjE3MTcgMC43NTQyNzcgMjAuNTkxOCAxLjE4MTA3IDIwLjg4MTMgMS42OTM3TDI1Ljc5MDUgMTAuMzY0NEMyNi4wNzUgMTAuODY1MyAyNi4yMjQ2IDExLjQzMTUgMjYuMjI0NiAxMi4wMDc2QzI2LjIyNDYgMTIuNTgzNiAyNi4wNzUgMTMuMTQ5OCAyNS43OTA1IDEzLjY1MDdaIiBmaWxsPSJ1cmwoI3BhaW50NF9saW5lYXJfMzY3NTlfNzY3ODUpIi8+CjxwYXRoIGQ9Ik0wLjQzNjAyMiAxMy42NTA3TDMuODg0MDkgMTkuNzE3N0wzLjg1NjI5IDE5LjY2OTdMNC45ODYyNiAxNy43NjYyTDEzLjA3NTYgMy42NzgxMVYzLjY5NTgxTDE1LjIyMTggMEg4LjIzOTY5QzcuNjUxMjYgMC4wMDEzMjA2IDcuMDczNzMgMC4xNTg4MDggNi41NjYxIDAuNDU2Mzc0QzYuMDU4NDYgMC43NTM5NCA1LjYzODkgMS4xODA5MiA1LjM1MDI4IDEuNjkzN0wwLjQzNjAyMiAxMC4zNjQ0QzAuMTUwMjg1IDEwLjg2NDkgMCAxMS40MzEzIDAgMTIuMDA3NkMwIDEyLjU4MzkgMC4xNTAyODUgMTMuMTUwMiAwLjQzNjAyMiAxMy42NTA3WiIgZmlsbD0idXJsKCNwYWludDVfbGluZWFyXzM2NzU5Xzc2Nzg1KSIvPgo8cGF0aCBvcGFjaXR5PSIwLjUxIiBkPSJNMTUuMjIyIDBMMTMuMTEzOCAzLjY2OEwxMy41MDU2IDQuMjkyNEwxNS4yMjIgMFoiIGZpbGw9InVybCgjcGFpbnQ2X2xpbmVhcl8zNjc1OV83Njc4NSkiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjIuNTg0OTgiIHkxPSI2IiB4Mj0iMjEuNDUzNCIgeTI9IjE3LjI4NTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDFfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iNi44ODUwMyIgeTE9IjE0LjU0MTkiIHgyPSI5LjYwMjY5IiB5Mj0iMjEuMTA5MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMTJCODg2Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQyNEFERiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50Ml9saW5lYXJfMzY3NTlfNzY3ODUiIHgxPSI2LjAxNzk4IiB5MT0iMTYuMDkzMSIgeDI9IjE1LjM1ODkiIHkyPSIyNi42MDYzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQzX2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjYuODY0MzIiIHkxPSIxNC41MzE0IiB4Mj0iOS41OTczOCIgeTI9IjIxLjExNDciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTIuNzUwMyIgeTE9IjQuOTI5NDMiIHgyPSIyNi43NTUiIHkyPSIxMS44NzM0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMxMkI4ODYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDI0QURGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ1X2xpbmVhcl8zNjc1OV83Njc4NSIgeDE9IjEuNzQxMzMiIHkxPSI0LjkyOTQzIiB4Mj0iMTUuNzQ5OSIgeTI9IjExLjg3ODUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDZfbGluZWFyXzM2NzU5Xzc2Nzg1IiB4MT0iMTMuMzU1IiB5MT0iMS4wNzMxIiB4Mj0iMTUuNTUzNiIgeTI9IjEuNzY3MDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzEyQjg4NiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MjRBREYiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K" alt="">Ave.ai</a><span class="cross">×</span><a class="brand brand-qrl" href="https://www.fairmint.dev/" target="_blank" rel="noopener noreferrer"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im1hcmsiIHgxPSI1IiB5MT0iNSIgeDI9IjU4IiB5Mj0iNTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI2Q5YzRmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5MTY0ZmMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSJ1cmwoI21hcmspIi8+CiAgPHBhdGggZD0iTTE4IDI4YzAtOS4zIDYuNi0xNSAxNi0xNWgxNWMwIDkuNS02LjMgMTUtMTUuOCAxNUgxOFoiIGZpbGw9IiMwOTA2MGUiLz4KICA8cGF0aCBkPSJNMTggNTFWMzkuNUMxOCAzMSAyNCAyNyAzMiAyN2g2YzAgOC41LTQuNiAxNC0xMyAxNHYyLjZDMjUgNDguMyAyMi41IDUxIDE4IDUxWiIgZmlsbD0iIzA5MDYwZSIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iNDUiIHI9IjciIGZpbGw9IiMwOTA2MGUiLz4KPC9zdmc+Cg==" alt="">$QRL</a>
+    <span class="links"><a href="https://x.com/AveaiGlobal" target="_blank" rel="noopener noreferrer">Ave X ↗</a><a href="https://x.com/FairMint_Dev" target="_blank" rel="noopener noreferrer">FairMint X ↗</a></span>
+  </div></footer>
+
+  <div class="mobile-action"><button type="button" class="share-mini" id="share-mini" data-share aria-label="分享活动到社群" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/></svg><span>分享</span></button><a class="btn btn-ghost" id="m-left" href="#leaderboard">看榜单</a><a class="btn btn-cta" href="https://ave.ai/token/0x4ff46e8b9e221774b111ba87afbb12bca5b97777-bsc" data-token="0x4ff46e8b9e221774b111ba87afbb12bca5b97777" data-symbol="QRL" target="_blank" rel="noopener noreferrer">去交易</a></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// ===== 活动配置（build_page.py 填）=====
+const START_AT = '2026-12-28T14:00:00+08:00';
+const END_AT = '2027-01-03T23:59:59+08:00';
+const LEADERBOARD_API_URL = ''; // studio 中转；空 = 开赛后公布
+const TXT = {"cdStart": "距开赛", "cdEnd": "距收官", "d": "天", "h": "时", "m": "分", "stSoon": "开赛后公布", "stLive": "实时更新 · 约每分钟", "stFrozen": "活动已结束 · 待核验", "stStale": "刷新失败 · 显示上次结果", "stError": "暂时无法获取", "pending": "待更新", "under": "未满 500 U", "tradeTip": "如未自动打开交易页：合约已复制，在 Ave 搜索栏粘贴即可交易", "joinIn": "一键加入社群", "joinInTip": "点击按钮直接进入社群；二维码可分享给好友，用 Ave App 扫码加入。", "joinApp": "如未自动打开社群：请在 Ave App「社交」里搜索 QRL 社群", "joinWeb": "未检测到 Ave App：请先安装 Ave App 再入群", "copied": "合约地址已复制", "emptyLive": "比赛进行中", "emptyVolume": "还没有有效交易上榜，单笔满 20 U 即计入。", "shareApp": "分享活动到社群", "shareCopied": "活动文案和链接已复制，粘贴到社群即可", "shareOpening": "活动文案已复制，正在打开社群：进群后在输入框长按粘贴发送", "shareFail": "文案已复制：请在 Ave App 底部进入「社交」，选择社群后粘贴发送", "shareText": "🔥 Ave × $QRL 交易大赛\n总奖池 20,000 U，2% 交易税全部补回\n12/28 14:00 至 1/3 23:59（UTC+8），在 Ave 交易 $QRL 即自动参赛\n合约：0x4ff46e8b9e221774b111ba87afbb12bca5b97777\n活动详情和实时榜单 👉 ", "meRank": "第 {r} 名", "meNoRank": "未上榜", "meSmall": "另有 {n} 笔不足 20 U，不计入排名，税照常补回。", "meTag": "我", "meIn": "已达标", "meOut": "未达标", "meBar": "预计奖励", "meMore": "再交易 {v} ", "meMoreAbout": "再交易约 {v} ", "meMoreMin": "再完成 1 笔满 {m} 的交易", "meNextFull": "{more}即可进入前 50 名", "meNextOpen": "{more}即可拿排行榜奖励，前 50 名还有 {n} 个名额", "meNextTop": "当前第 1 名，保持到收官即可拿下冠军奖金", "meNextUp": "{more}可升到第 {r} 名，排行榜奖励变为 {p}", "meNote": "按当前排名和达标人数估算，会随时变化；最终以活动结束后核验为准。", "meA1": "交易量排行榜", "meA1no": "满 500 U 且进入前 50 名有奖", "meA2": "达标平分池", "meA2yes": "已达标，当前 {n} 人平分", "meA2wait": "已达标，人数更新后显示金额", "meA2no": "{more}即可参与平分", "meA3": "Ave 社群激励", "meA3yes": "交易额已满 50 U，进群情况由系统核验", "meA3in": "已达标，当前 {n} 人平分，留在群内到收官", "meA3inWait": "交易额和进群都已完成，留在群内到收官即可平分", "meA3out": "交易额已满 50 U，加入社群并留到收官即可平分。刚进群的约 10 分钟后更新", "meA3outTag": "需进群", "meA3noIn": "已进群，{more}即可平分", "meA3no": "{more}并加入社群即可平分", "meA3tag": "交易达标", "meHint": "粘贴要查询的钱包地址", "meBad": "地址格式不对，应为 0x 开头的 42 位地址", "meLoading": "正在查询…", "meFail": "暂时查不到，请稍后再试"};
+const VOLUME_TIERS = [[1, 2000], [2, 1300], [3, 900], [10, 300], [20, 190], [50, 60]];       // [[该档最后一名, 单人奖励]]
+const COMMUNITY_GROUP_ID = '';
+const POOL_PRIZE = 5000, COMMUNITY_PRIZE = 5000, RANK_MIN = 500, TAX = 0.02;
+// ====================================
+
+// 有新版就自动刷新一次（12/23）：网页缓存 10 分钟，Ave App 杀进程也不清，用户会一直看旧版。
+// 每个版本每个页面最多刷一次；读不到版本号、超过 5 秒才返回、存不了标记时都不刷，避免反复刷新或打断操作。
+const BUILD = 'a39bc4397e';
+(async () => {
+  try {
+    const t0 = Date.now(), r = await fetch('/version.txt?t=' + t0, { cache: 'no-store', credentials: 'omit' });
+    const v = r.ok ? (await r.text()).trim() : '';
+    if (!/^[0-9a-f]{10}$/.test(v) || v === BUILD || Date.now() - t0 > 5000) return;
+    const u = new URL(location.href), key = 'qrl-v-' + u.pathname;
+    if (u.searchParams.get('v') === v || sessionStorage.getItem(key) === v) return;
+    sessionStorage.setItem(key, v);
+    u.searchParams.set('v', v);
+    location.replace(u.href);
+  } catch {}
+})();
+
+const startsAt = START_AT ? Date.parse(START_AT) : null;
+const endsAt = END_AT ? Date.parse(END_AT) : (null);
+const fmtN = new Intl.NumberFormat('en-US');
+const fmt2 = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const usd = (v, f = fmt2) => document.documentElement.lang === 'en' ? '$' + f.format(v) : f.format(v) + ' U';
+
+let toastTimer;
+function showToast(m) { const t = document.getElementById('toast'); t.textContent = m; t.classList.add('visible'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('visible'), 3500); }
+
+// 活动时间
+(() => {
+  if (startsAt == null) return;
+  const f = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+  const fmt = t => f.format(new Date(t)).replace(/\//g, '.');
+  document.getElementById('event-range').textContent = fmt(startsAt) + ' — ' + fmt(endsAt) + ' (UTC+8)';
+})();
+function tickCountdown() {
+  const el = document.getElementById('countdown');
+  if (startsAt == null) return;
+  const now = Date.now();
+  if (now >= endsAt) { el.hidden = true; return; }
+  const up = now < startsAt, s = Math.ceil(((up ? startsAt : endsAt) - now) / 1000);
+  const d = Math.floor(s / 86400), h = Math.floor(s / 3600) % 24, m = Math.floor(s / 60) % 60;
+  el.hidden = false;
+  el.innerHTML = (up ? TXT.cdStart : TXT.cdEnd) + ' <b>' + d + '</b>' + TXT.d + ' <b>' + h + '</b>' + TXT.h + ' <b>' + m + '</b>' + TXT.m;
+}
+tickCountdown(); setInterval(tickCountdown, 30000);
+
+// 语言切换记住选择
+document.querySelector('.lang-switch')?.addEventListener('click', e => { try { localStorage.setItem('qrl-lang', e.currentTarget.dataset.lang); } catch {} });
+
+// ===== 去交易：App 内跳原生 K 线页（沿用 OFT 第二季真机测通的写法），App 外打开 ave.ai 网页 =====
+const UA = navigator.userAgent || '';
+// DApp 方式打开（iOS 路由 isDapp=1，安卓 browser=dapp）：切换语言会丢参数，所以记到会话里
+const dappMode = (() => {
+  const on = /[?&](isDapp=1|browser=dapp)(&|$)/i.test(location.search);
+  try { if (on) sessionStorage.setItem('qrl-dapp', '1'); return on || sessionStorage.getItem('qrl-dapp') === '1'; } catch { return on; }
+})();
+const inAveApp = () => /Ave\.ai|ChainPulse/i.test(navigator.userAgent || '') || (dappMode && !!window.ethereum);
+const isMobile = /iPhone|iPad|iPod|Android|HarmonyOS|OpenHarmony/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+const quietCopy = text => { try { navigator.clipboard?.writeText(text).catch(() => {}); } catch {} };
+function openAndWatch(url, wait, onFail) {
+  let left = false;
+  const leave = () => { left = true; }, vis = () => { if (document.hidden) left = true; };
+  window.addEventListener('pagehide', leave, { once: true });
+  document.addEventListener('visibilitychange', vis);
+  try { window.location.href = url; } catch {}
+  setTimeout(() => { document.removeEventListener('visibilitychange', vis); if (!left && !document.hidden) onFail(); }, wait);
+}
+const iosBridgeAvailable = () => !!(window.WKWebViewJavascriptBridge || window.webkit?.messageHandlers?.iOS_Native_InjectJavascript);
+function withIosBridge(cb) {
+  if (window.WKWebViewJavascriptBridge) return cb(window.WKWebViewJavascriptBridge);
+  if (window.WKWVJBCallbacks) return window.WKWVJBCallbacks.push(cb);
+  window.WKWVJBCallbacks = [cb];
+  window.webkit?.messageHandlers?.iOS_Native_InjectJavascript?.postMessage(null);
+}
+if (iosBridgeAvailable()) { try { withIosBridge(() => {}); } catch {} }
+function openTradeInApp(t) {
+  const route = 'native://m.ave.ai/kline/index?token=' + t.token + '&chain=bsc&symbol=' + encodeURIComponent(t.symbol);
+  try {
+    if (iosBridgeAvailable()) { withIosBridge(b => b.callHandler('iosJSAPI', { method: 'routeTo', data: [route] }, () => {})); return true; }
+    if (typeof window._tw_?.openMarketPage === 'function') { window._tw_.openMarketPage(t.token, t.symbol, 'bsc'); return true; }
+    if (typeof window.main?.openMarket === 'function') { window.main.openMarket(t.token, 'bsc'); return true; }
+  } catch {}
+  if (!inAveApp()) return false;
+  quietCopy(t.token);
+  const link = /Android/i.test(UA) ? 'ave://openapp/kline?token=' + t.token + '&chain=bsc' : 'ave://open/v1?checkLogin=&miniVersion=&url=' + encodeURIComponent(route);
+  openAndWatch(link, 1500, () => showToast(TXT.tradeTip));
+  return true;
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest?.('a[data-token]');
+  if (a && openTradeInApp({ token: a.dataset.token, symbol: a.dataset.symbol || '' })) e.preventDefault();
+});
+
+document.addEventListener('click', async e => {
+  const b = e.target.closest?.('[data-copy]');
+  if (!b) return;
+  let ok = false;
+  try { await navigator.clipboard.writeText(b.dataset.copy); ok = true; } catch {
+    // 部分 App 内置浏览器不开放剪贴板接口：退回老写法
+    const x = document.createElement('textarea'); x.value = b.dataset.copy; x.readOnly = true; x.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.append(x); x.select(); x.setSelectionRange(0, x.value.length);
+    try { ok = document.execCommand('copy'); } catch {}
+    x.remove();
+  }
+  showToast(ok ? b.dataset.copied || TXT.copied : b.dataset.copy);
+});
+
+// 入群（社群 ID 填好后才有按钮）
+(() => {
+  const btn = document.getElementById('join-in-app');
+  if (!btn || !COMMUNITY_GROUP_ID) return;
+  const link = 'ave://link.ave.ai/community/group?id=' + encodeURIComponent(COMMUNITY_GROUP_ID);
+  const route = 'native://m.ave.ai/community/group?id=' + encodeURIComponent(COMMUNITY_GROUP_ID);
+  btn.href = link;
+  if (inAveApp()) { btn.textContent = TXT.joinIn; document.getElementById('join-tip').textContent = TXT.joinInTip; }   // 已在 App 内：不再说「打开 Ave App」
+  if (!isMobile && !inAveApp()) { btn.style.display = 'none'; return; }   // 电脑上调不起 App：只留二维码和复制链接
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    if (inAveApp() && iosBridgeAvailable()) { try { withIosBridge(b => b.callHandler('iosJSAPI', { method: 'routeTo', data: [route] }, () => {})); return; } catch {} }
+    openAndWatch(link, 2000, () => showToast(inAveApp() ? TXT.joinApp : TXT.joinWeb));
+  });
+})();
+
+// ===== 分享到社群（照 OFT 第二季过渡方案）：App 内 → 复制文案 + 链接 → 跳社群列表，进群粘贴；App 外 → 只复制 =====
+// App 出原生「选群发送」方法后再换。活动结束后隐藏。
+const SHARE_ROUTE = 'native://m.ave.ai/favorite/index?favoriteType=community';
+function copyText(text) {
+  let ok = false;
+  try {
+    const t = Object.assign(document.createElement('textarea'), { value: text, readOnly: true });
+    t.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.append(t); t.select(); t.setSelectionRange(0, text.length);
+    ok = document.execCommand('copy'); t.remove();
+  } catch {}
+  quietCopy(text);
+  return ok;
+}
+function shareEvent() {
+  copyText(TXT.shareText + location.origin + location.pathname);
+  if (!inAveApp()) return showToast(TXT.shareCopied);
+  showToast(TXT.shareOpening);
+  setTimeout(() => {
+    try {
+      if (iosBridgeAvailable()) {
+        withIosBridge(b => b.callHandler('iosJSAPI', { method: 'routeTo', data: [SHARE_ROUTE] }, () => {}));
+        setTimeout(() => { if (!document.hidden) showToast(TXT.shareFail); }, 2000);
+        return;
+      }
+    } catch {}
+    openAndWatch('ave://open/v1?checkLogin=&miniVersion=&url=' + encodeURIComponent(SHARE_ROUTE), 1500, () => showToast(TXT.shareFail));
+  }, 1200);
+}
+(() => {
+  if (endsAt != null && Date.now() >= endsAt) return;
+  document.getElementById('share-row').hidden = document.getElementById('share-mini').hidden = false;
+  document.body.classList.add('can-share');
+  if (inAveApp()) document.getElementById('share-text').textContent = TXT.shareApp;
+  document.querySelectorAll('[data-share]').forEach(b => b.addEventListener('click', shareEvent));
+})();
+
+// ===== 识别当前钱包：安卓 / 注入对象 getWalletAddress、appGetCache，iOS 桥接 iosJSAPI=====
+const ethWallet = (method = 'eth_accounts', wait = 1500) => Promise.race([   // 标准钱包接口；eth_accounts 不弹窗，eth_requestAccounts 会弹连接确认
+  (async () => { try { const a = await window.ethereum?.request?.({ method }); return /^0x[0-9a-fA-F]{40}$/.test(a?.[0]) ? a[0] : null; } catch { return null; } })(),
+  new Promise(r => setTimeout(() => r(null), wait)),
+]);
+// 当前钱包：普通方式先问 App 桥接，DApp 方式先问标准钱包接口，拿不到再换另一种
+async function getWallet() {
+  return dappMode ? await ethWallet() || await getAppWallet() : await getAppWallet() || await ethWallet();
+}
+// 钱包变了（切换钱包、连接钱包、回到页面）就通知「我的数据」
+let appWallet = null;
+function setWallet(a) {
+  if (!a || a.toLowerCase() === appWallet?.toLowerCase()) return false;
+  appWallet = a;
+  document.dispatchEvent(new CustomEvent('ave-wallet'));
+  return true;
+}
+function getAppWallet() {
+  const pick = v => { const m = String(v && typeof v === 'object' ? JSON.stringify(v) : v || '').match(/0x[0-9a-fA-F]{40}/); return m ? m[0] : null; };
+  return new Promise(resolve => {
+    let done = false;
+    const finish = v => { if (!done) { done = true; resolve(v); } };
+    setTimeout(() => finish(null), 3000);
+    try {
+      for (const o of [window.main, window._tw_]) {
+        if (typeof o?.getWalletAddress === 'function') { const a = pick(o.getWalletAddress()); if (a) return finish(a); }
+        if (typeof o?.appGetCache === 'function') { const a = pick(o.appGetCache('currentAccount')); if (a) return finish(a); }
+      }
+    } catch {}
+    if (iosBridgeAvailable()) {
+      try {
+        withIosBridge(b => b.callHandler('iosJSAPI', { method: 'getWalletAddress' }, r => {
+          const a = pick(r);
+          if (a) return finish(a);
+          b.callHandler('iosJSAPI', { method: 'appGetCache', data: ['currentAccount'] }, r2 => finish(pick(r2)));
+        }));
+      } catch { finish(null); }
+    } else finish(null);
+  });
+}
+(async () => {
+  for (let i = 0; dappMode && !window.ethereum && i < 10; i++) await new Promise(r => setTimeout(r, 200));   // 钱包接口可能晚一点才注入
+  if (!inAveApp()) return;
+  setWallet(await getWallet());
+  try { window.ethereum?.on?.('accountsChanged', async () => setWallet(await getWallet())); } catch {}
+  document.addEventListener('visibilitychange', async () => { if (!document.hidden) setWallet(await getWallet()); });
+})();
+
+// App 外显示下载条
+(() => {
+  const bar = document.getElementById('dl-bar');
+  if (!bar || inAveApp()) return;
+  try { if (sessionStorage.getItem('qrl-dl-closed')) return; } catch {}
+  bar.hidden = false;
+  document.getElementById('dl-close').addEventListener('click', () => { bar.hidden = true; try { sessionStorage.setItem('qrl-dl-closed', '1'); } catch {} });
+})();
+
+// ===== 榜单 =====
+// 数据来自中转 server/qrl_board.py：
+// { status: 1, stale?, data: { updated_at(首轮前 null), total_trader_count, total_tx_volume, pool_qualified_count, community_qualified_count(群 ID 未配时 null),
+//   volume: [{ rank, address(已打码), volume }] } }；/me?address= → { volume, tax_volume, rank, in_community, filtered_small_count, address }
+(() => {
+  const $ = id => document.getElementById(id), body = $('board-body'), status = $('data-status'), empty = $('empty');
+  const POOL_MIN = 200, GROUP_MIN = 50, TRADE_MIN = 20, LAST = VOLUME_TIERS[VOLUME_TIERS.length - 1][0];
+  let snapshot = null, me = null, look = null;   // look = 正在看的地址
+  const started = () => startsAt != null && Date.now() >= startsAt, ended = () => endsAt != null && Date.now() > endsAt;
+  const prizeOf = (r, v) => { if (r && v >= RANK_MIN) for (const [last, p] of VOLUME_TIERS) if (r <= last) return p; return 0; };   // 不满 500 U 不发排行榜奖
+  const cash = v => usd(v, Number.isInteger(v) ? fmtN : fmt2);
+  const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
+
+  function row(r, x) {
+    const tr = document.createElement('tr'), cell = (tag, cls, text) => { const c = document.createElement(tag); c.className = cls; c.textContent = text; tr.append(c); return c; };
+    if (r <= 3) tr.className = 'r' + r;
+    cell('th', 'rank', String(r).padStart(2, '0')).scope = 'row';
+    const a = cell('td', 'addr', '');
+    if (x) for (const [cls, t] of [['full', x.address], ['short', x.address.slice(0, 6) + '…' + x.address.slice(-4)]]) { const e = document.createElement('span'); e.className = cls; e.textContent = t; a.append(e); }
+    else { a.textContent = TXT.pending; a.classList.add('pending'); }
+    if (x && me && r === me.rank && x.address === me.address) { tr.classList.add('mine'); const t = document.createElement('span'); t.className = 'mine-tag'; t.textContent = TXT.meTag; a.append(t); }
+    cell('td', 'num', x ? usd(x.volume) : '—');
+    const p = x ? prizeOf(r, x.volume) : prizeOf(r, RANK_MIN);
+    cell('td', 'num reward', p ? cash(p) : TXT.under);
+    return tr;
+  }
+  function render() {
+    const by = new Map((snapshot?.volume || []).map(x => [x.rank, x]));
+    body.replaceChildren(...Array.from({ length: LAST }, (_, i) => row(i + 1, by.get(i + 1))));
+    empty.hidden = by.size > 0;
+    if (started()) { $('empty-title').textContent = TXT.emptyLive; $('empty-desc').textContent = TXT.emptyVolume; }
+  }
+  // 平分池 / 社群激励：当前达标人数 + 按当前人数每人约得
+  function renderLive(key, n, prize) {
+    const box = $('live-' + key), ok = Number.isInteger(n) && n >= 0;
+    box.querySelector('.live-n').textContent = ok ? fmtN.format(n) : '—';
+    box.querySelector('.live-each').textContent = ok && n > 0 ? usd(prize / n) : '—';
+  }
+  const clock = t => new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(t) + ' (UTC+8)';
+  async function refresh() {
+    try {
+      const res = await fetch(LEADERBOARD_API_URL, { cache: 'no-store', credentials: 'omit' }), j = await res.json();
+      if (!res.ok || j.status !== 1 || !j.data) throw 0;
+      snapshot = j.data;
+      $('trader-count').textContent = fmtN.format(j.data.total_trader_count || 0);
+      $('total-volume').textContent = usd(Number(j.data.total_tx_volume) || 0);
+      const t = Date.parse(j.data.updated_at);
+      $('updated-at').textContent = Number.isFinite(t) ? clock(t) : '—';
+      status.textContent = !j.data.updated_at ? TXT.stSoon : endsAt && Date.now() > endsAt + 1800000 ? TXT.stFrozen : j.stale ? TXT.stStale : TXT.stLive;
+      status.dataset.state = 'ready';
+      renderLive('pool', j.data.pool_qualified_count, POOL_PRIZE);
+      renderLive('community', j.data.community_qualified_count, COMMUNITY_PRIZE);
+      render(); renderMe();
+    } catch { status.textContent = snapshot ? TXT.stStale : TXT.stError; status.dataset.state = 'error'; }
+  }
+
+  // ===== 我的数据：App 内用当前钱包，App 外粘贴地址查询；开赛后显示 =====
+  // 预计奖励 = 排行榜名次奖 + 平分池 ÷ 达标人数 + 社群激励 ÷ 达标人数；预计补税 = 全部 QRL 交易额（含不足 20 U 的单笔）× 2%，单独列
+  // 还差多少：不足 20 U 时照着差额交易不计入，改提示「1 笔满 20 U」
+  const more = (n, about) => n < TRADE_MIN ? fill(TXT.meMoreMin, { m: cash(TRADE_MIN) }) : fill(about ? TXT.meMoreAbout : TXT.meMore, { v: usd(n) });
+  function item(cls, name, desc, amount, ratio) {
+    const li = document.createElement('li'); li.className = cls;
+    for (const [tag, t] of [['h3', name], ['b', amount], ['p', desc]]) { const e = document.createElement(tag); e.textContent = t; li.append(e); }
+    if (ratio != null && ratio < 1) { const bar = document.createElement('div'), i = document.createElement('i'); bar.className = 'me-bar'; i.style.width = Math.max(ratio * 100, 2) + '%'; bar.append(i); li.append(bar); }
+    return li;
+  }
+  // in_community：true / false 来自上游；null = 还没有群成员数据，只确认交易额，不能说人家没进群
+  function groupItem(v, prize, n) {
+    if (prize) return item('win', TXT.meA3, fill(TXT.meA3in, { n: fmtN.format(n) }), cash(prize));
+    if (v < GROUP_MIN) return item('', TXT.meA3, fill(me.in_community ? TXT.meA3noIn : TXT.meA3no, { more: more(GROUP_MIN - v) }), cash(0), v / GROUP_MIN);
+    if (me.in_community === true) return item('done', TXT.meA3, TXT.meA3inWait, '✓ ' + TXT.meIn);
+    if (me.in_community === false) return item('wait', TXT.meA3, TXT.meA3out, TXT.meA3outTag);
+    return item('done', TXT.meA3, TXT.meA3yes, '✓ ' + TXT.meA3tag);
+  }
+  function renderMe() {
+    if (!me || !snapshot) return;
+    const v = me.volume, list = snapshot.volume || [], at = r => list.find(x => x.rank === r)?.volume, winners = list.filter(x => x.volume >= RANK_MIN).length;
+    const volPrize = prizeOf(me.rank, v), full = winners >= LAST, floor = full ? at(LAST) : RANK_MIN;
+    const poolN = snapshot.pool_qualified_count, inPool = v >= POOL_MIN, poolPrize = inPool && Number.isInteger(poolN) ? POOL_PRIZE / Math.max(poolN, 1) : 0;
+    const groupN = snapshot.community_qualified_count, groupPrize = me.in_community === true && v >= GROUP_MIN && Number.isInteger(groupN) ? COMMUNITY_PRIZE / Math.max(groupN, 1) : 0;
+    const total = volPrize + poolPrize + groupPrize;
+    $('me-reward').textContent = cash(total); $('me-reward').classList.toggle('zero', !total);
+    $('me-volume').textContent = usd(v); $('me-rank').textContent = me.rank ? fill(TXT.meRank, { r: me.rank }) : TXT.meNoRank; $('me-floor').textContent = cash(floor);
+    $('me-tax').textContent = Number.isFinite(me.tax_volume) ? usd(me.tax_volume * TAX) : '—';
+    const chip = $('me-chip'); chip.hidden = false; chip.textContent = total ? TXT.meIn : TXT.meOut; chip.classList.toggle('on', !!total);
+    let next = '';
+    if (!ended()) {
+      if (!volPrize) next = full ? fill(TXT.meNextFull, { more: more(Math.max(floor - v, 0) + .01, true) }) : fill(TXT.meNextOpen, { more: more(RANK_MIN - v), n: LAST - winners });
+      else if (me.rank === 1) next = TXT.meNextTop;
+      else {
+        const i = VOLUME_TIERS.findIndex(([l]) => me.rank <= l), up = VOLUME_TIERS[i - 1], need = up && at(up[0]) - v;
+        if (need >= 0) next = fill(TXT.meNextUp, { more: more(need + .01, true), r: up[0], p: cash(up[1]) });
+      }
+    }
+    $('me-next').hidden = !next; $('me-next').textContent = next;
+    $('me-small').textContent = TXT.meNote + (me.filtered_small_count ? ' ' + fill(TXT.meSmall, { n: me.filtered_small_count }) : '');
+    $('me-items').replaceChildren(
+      item(volPrize ? 'win' : '', TXT.meA1, volPrize ? fill(TXT.meRank, { r: me.rank }) : TXT.meA1no, cash(volPrize), volPrize ? null : v / RANK_MIN),
+      item(inPool ? poolPrize ? 'win' : 'done' : '', TXT.meA2, inPool ? poolPrize ? fill(TXT.meA2yes, { n: fmtN.format(Math.max(poolN, 1)) }) : TXT.meA2wait : fill(TXT.meA2no, { more: more(POOL_MIN - v) }), inPool && !poolPrize ? '✓ ' + TXT.meIn : cash(poolPrize), v / POOL_MIN),
+      groupItem(v, groupPrize, Math.max(groupN, 1)));
+    $('me-addr').textContent = look.slice(0, 6) + '…' + look.slice(-4);
+    $('me-wallet').hidden = $('me-data').hidden = false; $('me-form').hidden = true;
+    const bar = $('m-left'); bar.href = '#me'; bar.classList.add('has-reward'); bar.textContent = TXT.meBar + ' ' + cash(total);
+  }
+  const meMsg = (t, err) => { $('me-msg').textContent = t; $('me-msg').className = err ? 'err' : ''; };
+  async function refreshMe() {
+    const addr = look;
+    if (!addr) return;
+    try {
+      const j = await (await fetch(LEADERBOARD_API_URL + '/me?address=' + addr, { cache: 'no-store', credentials: 'omit' })).json();
+      if (j.status !== 1) throw 0;
+      if (addr !== look) return;
+      me = j.data; renderMe(); render();
+    } catch { if (addr === look && !me) { $('me-form').hidden = false; meMsg(TXT.meFail, true); } }
+  }
+  function lookAt(addr) {
+    if (addr.toLowerCase() === look?.toLowerCase()) return refreshMe();
+    look = addr; me = null; $('me-data').hidden = $('me-wallet').hidden = $('me-chip').hidden = true;
+    refreshMe();
+  }
+  $('me-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const a = $('me-input').value.trim();
+    if (!/^0x[0-9a-fA-F]{40}$/.test(a)) return meMsg(TXT.meBad, true);
+    $('me-input').blur(); meMsg(TXT.meLoading);
+    try { localStorage.setItem('qrl-look', a); } catch {}
+    lookAt(a);
+  });
+  $('me-change').addEventListener('click', () => { $('me-form').hidden = false; meMsg(TXT.meHint); $('me-input').value = ''; $('me-input').focus(); });
+
+  render();
+  if (!LEADERBOARD_API_URL) { status.textContent = TXT.stSoon; return; }   // 接口还没接：榜单显示「开赛后公布」，不出「我的数据」
+  const tick = () => {
+    if (document.hidden || !started()) return;
+    $('me').hidden = false;
+    if (!look && appWallet) lookAt(appWallet); else refreshMe();
+  };
+  document.addEventListener('ave-wallet', () => { if (started()) { $('me').hidden = false; lookAt(appWallet); } });   // 切换 App 钱包：以当前钱包为准
+  try { const a = localStorage.getItem('qrl-look'); if (!inAveApp() && /^0x[0-9a-fA-F]{40}$/.test(a || '')) look = a; } catch {}
+  tick(); setInterval(tick, 60000);
+  refresh();
+  setInterval(() => { if (!document.hidden && !(endsAt && Date.now() > endsAt + 1800000)) refresh(); }, 30000);
+})();
+</script>
+</body>
+</html>
